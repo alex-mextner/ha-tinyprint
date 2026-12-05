@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-05T00:30:27.099332+00:00",
+  "canonical_project": "https://github.com/alex-mextner/ha-tinyprint",
+  "archive_repository": "alex-mextner/archive-ha-tinyprint-worktrees",
+  "archive_url": "https://github.com/alex-mextner/archive-ha-tinyprint-worktrees",
+  "clone_url": "https://github.com/alex-mextner/archive-ha-tinyprint-worktrees.git",
+  "private": true,
+  "owner_id": 111590326,
+  "actions": {
+    "enabled": false,
+    "sha_pinning_required": false
+  },
+  "reason": "Original project is public; archival paths, Git metadata and WIP require a separate owned private destination. No existing owned private mirror was found."
+}

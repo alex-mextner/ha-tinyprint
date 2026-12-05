@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-05T00:48:07.607892+00:00",
+  "source_worktree_copies_removed": 4,
+  "copied_registration_directories_removed": 4,
+  "verified_file_count": 269,
+  "verified_source_bytes": 2062430,
+  "archive_source_ref": "refs/heads/archive/odroid-worktrees-20261205",
+  "archive_source_sha": "32b6ccee82734bb3f899684d3ce88c4a8d652e27",
+  "private_destination": true,
+  "actions_disabled": true,
+  "credential_files_read_copied_moved": 0,
+  "filesystem_available_bytes_before": 68413796352,
+  "filesystem_available_bytes_after": 68416765952,
+  "filesystem_available_bytes_observed_delta": 2969600,
+  "filesystem_delta_note": "Observed filesystem change includes any concurrent unrelated host activity.",
+  "original_primary_and_common_objects_retained": true,
+  "plan_sha256": "7cb8d9fcde35ddd09bf4cf06d676315ee8a484d79fc4b630e28f1ac143c8fe36",
+  "source_copy_count_remaining_from_initial144": 140
+}

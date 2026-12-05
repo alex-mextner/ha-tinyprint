@@ -1,0 +1,20 @@
+{
+  "approved": true,
+  "reviewer": "/root",
+  "at": "2026-12-05T00:44:40.901329+00:00",
+  "scope": "Exact eight literal preserved physical backup roots only",
+  "plan_sha256": "7cb8d9fcde35ddd09bf4cf06d676315ee8a484d79fc4b630e28f1ac143c8fe36",
+  "remote_script_sha256": "084ea10c8b18ab53900f4cdcefb2e5e0923eff7d99739d6cd6299018a6b0aada",
+  "local_script_sha256": "cdbf32cf8ac24bd876f226e81e874d9f1a588cd37d65fcabd0d7ba7ae739b2d3",
+  "literal_roots": [
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/installer-security",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/installer-security",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/studio-review",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/studio-review",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/studio-cancel-final",
+    "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/studio-cancel-final"
+  ],
+  "verification": "269 files / 2062430 bytes, 19 refs, maps and mount aliases, FETCH_HEAD closure, private archive independently verified by root"
+}
