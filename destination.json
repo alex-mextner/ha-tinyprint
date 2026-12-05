@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-05T00:58:56.225757+00:00",
+  "project": "ha-tinyprint",
+  "source_count": 4,
+  "canonical_project": "https://github.com/alex-mextner/ha-tinyprint",
+  "canonical_github_readback": {
+    "full_name": "alex-mextner/ha-tinyprint",
+    "private": false,
+    "html_url": "https://github.com/alex-mextner/ha-tinyprint",
+    "archived": false
+  },
+  "repository": "alex-mextner/archive-ha-tinyprint-worktrees",
+  "clone_url": "https://github.com/alex-mextner/archive-ha-tinyprint-worktrees.git",
+  "html_url": "https://github.com/alex-mextner/archive-ha-tinyprint-worktrees",
+  "private": true,
+  "owner_id": 111590326,
+  "created_this_run": false,
+  "existing_project_private": false,
+  "actions_enabled": false,
+  "ci_policy": "Actions disabled and read back before any source/history push; no collaborators added.",
+  "original_destination_receipt": "/home/ultra/.local/state/conloca-worktree-cleanup-20261204/odroid/destinations/ha-tinyprint.json",
+  "original_destination_receipt_sha256": "bce350b03fbbb42e28631819c6d9f75d92e55153f26fb88f6517345cc3c1ef7e",
+  "ubuntu_canonical_identity_readback": {
+    "id": 1419905160,
+    "full_name": "alex-mextner/ha-tinyprint",
+    "html_url": "https://github.com/alex-mextner/ha-tinyprint",
+    "private": false,
+    "archived": false
+  },
+  "at_ubuntu_reuse": "2026-12-05T07:53:44.954522+00:00"
+}

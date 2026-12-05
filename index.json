@@ -1,0 +1,57 @@
+{
+  "kind": "archival-snapshots-not-shipped-or-merged",
+  "project": "ha-tinyprint",
+  "batch": "001",
+  "sources": [
+    {
+      "id": "1606b0715f1d",
+      "original_path": "/run/media/ultra/backups/home-ultra/xp/ha-tinyprint/.worktrees/installer-security",
+      "head": "de86ba95bbe62e2ce215f93191ea0b9e21ded27b",
+      "files": 63,
+      "manifest": "sources/1606b0715f1d/manifest.json"
+    },
+    {
+      "id": "6f71e9da959d",
+      "original_path": "/run/media/ultra/backups/home-ultra/xp/ha-tinyprint/.worktrees/studio-cancel-final",
+      "head": "5f99efedb9decb4142ce46eaba72023f877f1b09",
+      "files": 42,
+      "manifest": "sources/6f71e9da959d/manifest.json"
+    },
+    {
+      "id": "dd67fd85c204",
+      "original_path": "/run/media/ultra/backups/home-ultra/xp/ha-tinyprint/.worktrees/bridge-transport",
+      "head": "87a4486ac28e29516a018fbf6939e838a07f285d",
+      "files": 78,
+      "manifest": "sources/dd67fd85c204/manifest.json"
+    },
+    {
+      "id": "f428cfd0ab14",
+      "original_path": "/run/media/ultra/backups/home-ultra/xp/ha-tinyprint/.worktrees/studio-review",
+      "head": "fa22083184368993c6015310ec49e57d08b63293",
+      "files": 47,
+      "manifest": "sources/f428cfd0ab14/manifest.json"
+    }
+  ],
+  "required_source_refs": {
+    "refs/wip/ubuntu-backup-20261205/head/1606b0715f1d": "de86ba95bbe62e2ce215f93191ea0b9e21ded27b",
+    "refs/wip/ubuntu-backup-20261205/head/6f71e9da959d": "5f99efedb9decb4142ce46eaba72023f877f1b09",
+    "refs/wip/ubuntu-backup-20261205/head/dd67fd85c204": "87a4486ac28e29516a018fbf6939e838a07f285d",
+    "refs/wip/ubuntu-backup-20261205/head/f428cfd0ab14": "fa22083184368993c6015310ec49e57d08b63293",
+    "refs/wip/ubuntu-backup-20261205/index/1606b0715f1d": "d15c0a369944bd65fde173f516c9af2037520638",
+    "refs/wip/ubuntu-backup-20261205/index/6f71e9da959d": "a501e53e14c0fa69593833ebf78bf6d0edad5605",
+    "refs/wip/ubuntu-backup-20261205/index/dd67fd85c204": "41fd30405479ed42d40243cd5d4394d36e4e437c",
+    "refs/wip/ubuntu-backup-20261205/index/f428cfd0ab14": "9f975a8a84d36e66f265f0165b5b55fa67586eaa",
+    "refs/wip/ubuntu-backup-20261205/state/0bbbff567fe14c45697b755324291fef059ae189": "0bbbff567fe14c45697b755324291fef059ae189",
+    "refs/wip/ubuntu-backup-20261205/state/3c8bdfd57a55ab569c2df92ce2be4f98eeeca2e7": "3c8bdfd57a55ab569c2df92ce2be4f98eeeca2e7",
+    "refs/wip/ubuntu-backup-20261205/state/477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b": "477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b",
+    "refs/wip/ubuntu-backup-20261205/state/55344a217837629d8c4060dee6418f6851b49ef4": "55344a217837629d8c4060dee6418f6851b49ef4",
+    "refs/wip/ubuntu-backup-20261205/state/5f99efedb9decb4142ce46eaba72023f877f1b09": "5f99efedb9decb4142ce46eaba72023f877f1b09",
+    "refs/wip/ubuntu-backup-20261205/state/75e32ba0bdaabb6396589425564088d4221be412": "75e32ba0bdaabb6396589425564088d4221be412",
+    "refs/wip/ubuntu-backup-20261205/state/87a4486ac28e29516a018fbf6939e838a07f285d": "87a4486ac28e29516a018fbf6939e838a07f285d",
+    "refs/wip/ubuntu-backup-20261205/state/ad81c9121405630d2874fd9a2f643badd4616b81": "ad81c9121405630d2874fd9a2f643badd4616b81",
+    "refs/wip/ubuntu-backup-20261205/state/de86ba95bbe62e2ce215f93191ea0b9e21ded27b": "de86ba95bbe62e2ce215f93191ea0b9e21ded27b",
+    "refs/wip/ubuntu-backup-20261205/state/e898292a1675321c887d007b45071c589079c3d3": "e898292a1675321c887d007b45071c589079c3d3",
+    "refs/wip/ubuntu-backup-20261205/state/fa22083184368993c6015310ec49e57d08b63293": "fa22083184368993c6015310ec49e57d08b63293"
+  },
+  "collection_script_sha256": "772de66c0c123bb4aa4812baea24a670a3368a1ead12c8ed0c4ea1ec25213bbe"
+}
