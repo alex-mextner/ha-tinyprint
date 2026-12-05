@@ -1,0 +1,18 @@
+{
+  "fetch_head_oids": {
+    "39611c114a6a": [
+      "5f99efedb9decb4142ce46eaba72023f877f1b09",
+      "3c8bdfd57a55ab569c2df92ce2be4f98eeeca2e7"
+    ],
+    "9287e99e7277": [
+      "fa22083184368993c6015310ec49e57d08b63293",
+      "3c8bdfd57a55ab569c2df92ce2be4f98eeeca2e7"
+    ],
+    "560b274d3f4b": [
+      "5f99efedb9decb4142ce46eaba72023f877f1b09",
+      "3c8bdfd57a55ab569c2df92ce2be4f98eeeca2e7"
+    ]
+  },
+  "all_reachable_from_published_refs": true,
+  "missing": []
+}
