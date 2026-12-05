@@ -1,0 +1,18 @@
+fix: hold preview slot and printer lock through repeated cancels (refs #4)
+
+- studio.py preview(): drain the executor render in a loop that suppresses
+  further CancelledErrors, so a second cancel can no longer release the
+  Semaphore(2) slot while the renderer thread still runs; the job exception
+  is still retrieved and the original cancellation re-raised.
+- connection.py _close(): run a single disconnect task and wait on it with
+  asyncio.wait under a fixed DISCONNECT_TIMEOUT (5 s) deadline. Caller
+  cancels are absorbed until the disconnect finishes or the deadline
+  expires, then the first CancelledError is re-raised, so the printer lock
+  is never released with the client still connected and no second
+  disconnect is started.
+- Real-HA regression tests: double-cancelled preview with a blocked render
+  keeps a third preview out; single and double cancel during disconnect keep
+  the lock until disconnected; a stuck disconnect still times out (patched
+  timeout) with and without cancels.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,9 @@
+fix: refuse symlinked or writable-by-others install paths in the bridge installer (refs #6)
+
+The installer now validates the prefix, app and config directories, the
+token/env secrets, the app marker and the systemd unit before writing:
+symlinks, foreign ownership, non-regular files and group/other-writable
+directories or secrets are refused, and directories are re-checked after
+creation under umask 077.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

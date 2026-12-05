@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 55344a217837629d8c4060dee6418f6851b49ef4 Alex Ultra <alex-mextner@users.noreply.github.com> 1792108136 +0200
+55344a217837629d8c4060dee6418f6851b49ef4 55344a217837629d8c4060dee6418f6851b49ef4 Alex Ultra <alex-mextner@users.noreply.github.com> 1792108137 +0200	reset: moving to HEAD
+55344a217837629d8c4060dee6418f6851b49ef4 fa22083184368993c6015310ec49e57d08b63293 Alex Ultra <alex-mextner@users.noreply.github.com> 1792109964 +0200	merge origin/feat/4-print-studio: Fast-forward
+fa22083184368993c6015310ec49e57d08b63293 fa22083184368993c6015310ec49e57d08b63293 Alex Ultra <alex-mextner@users.noreply.github.com> 1792109983 +0200	reset: moving to HEAD
+fa22083184368993c6015310ec49e57d08b63293 fa22083184368993c6015310ec49e57d08b63293 Alex Ultra <alex-mextner@users.noreply.github.com> 1792112195 +0200	reset: moving to HEAD
+fa22083184368993c6015310ec49e57d08b63293 477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b Alex Ultra <alex-mextner@users.noreply.github.com> 1792113297 +0200	commit: feat: authenticated LE print bridge server, ATT client and installer (refs #6)
+477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b 0bbbff567fe14c45697b755324291fef059ae189 Alex Ultra <alex-mextner@users.noreply.github.com> 1792114346 +0200	commit: feat: route Home Assistant printing through the bridge transport (refs #6)
+0bbbff567fe14c45697b755324291fef059ae189 e898292a1675321c887d007b45071c589079c3d3 Alex Ultra <alex-mextner@users.noreply.github.com> 1792115426 +0200	commit: fix: refuse late starts after a blind cancel and symlinked installer files (refs #6)
+e898292a1675321c887d007b45071c589079c3d3 ad81c9121405630d2874fd9a2f643badd4616b81 Alex Ultra <alex-mextner@users.noreply.github.com> 1792115865 +0200	commit: docs: document the bridge, run its tests in CI and pin the late-start refusal over HTTP (refs #6)
+ad81c9121405630d2874fd9a2f643badd4616b81 87a4486ac28e29516a018fbf6939e838a07f285d Alex Ultra <alex-mextner@users.noreply.github.com> 1792116050 +0200	merge origin/feat/4-print-studio: Merge made by the 'ort' strategy.

@@ -1,0 +1,12 @@
+fix: drain cancelled render before releasing the printer; ignore hidden panel controls (refs #4)
+
+Cancelling a studio print during rendering released the printer lock while
+the executor render kept running, so repeated start/cancel stacked render
+workers. Shield the render and wait for it to finish (also across repeated
+cancels, and in run_owned_job for repeated caller cancels) before re-raising.
+
+The panel serialized every [data-option] control, including hidden
+image-only fields; an emptied image width (0) made template/QR previews
+fail validation. Controls inside a hidden section are now skipped.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

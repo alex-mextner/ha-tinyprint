@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 fa22083184368993c6015310ec49e57d08b63293 Alex Ultra <alex-mextner@users.noreply.github.com> 1792111384 +0200
+fa22083184368993c6015310ec49e57d08b63293 fa22083184368993c6015310ec49e57d08b63293 Alex Ultra <alex-mextner@users.noreply.github.com> 1792111384 +0200	reset: moving to HEAD
+fa22083184368993c6015310ec49e57d08b63293 5f99efedb9decb4142ce46eaba72023f877f1b09 Alex Ultra <alex-mextner@users.noreply.github.com> 1792112061 +0200	commit: fix: hold preview slot and printer lock through repeated cancels (refs #4)

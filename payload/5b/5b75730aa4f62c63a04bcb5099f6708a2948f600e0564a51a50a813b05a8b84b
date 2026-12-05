@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "initial load: six templates; no preview or print",
+    "real-renderer preview makes no print call",
+    "editing invalidates the print authorization",
+    "stale async preview is ignored",
+    "mobile 390px: no horizontal overflow",
+    "one explicit print call; preview hash supplied; no double send",
+    "real file input/FileReader upload works",
+    "image preset changes actual final bitmap",
+    "diagnosis never invokes a print service",
+    "hidden image controls are not sent with template previews",
+    "untrusted template content rendered as text, not HTML",
+    "native mode keeps the Bluetooth wording",
+    "bridge mode: reachable bridge badge, local RSSI labelled local, print usable",
+    "zero browser JavaScript exceptions"
+  ],
+  "count": 14,
+  "browser_errors": [],
+  "scope": "Bundled component + real renderer; mock HA/BLE, no hardware"
+}

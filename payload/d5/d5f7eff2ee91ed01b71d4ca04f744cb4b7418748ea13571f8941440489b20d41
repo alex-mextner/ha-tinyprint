@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b Alex Ultra <alex-mextner@users.noreply.github.com> 1792113690 +0200
+477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b 477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b Alex Ultra <alex-mextner@users.noreply.github.com> 1792113690 +0200	reset: moving to HEAD
+477e1dbc7b2006cd879d42e7fdd5d7a4fe45723b de86ba95bbe62e2ce215f93191ea0b9e21ded27b Alex Ultra <alex-mextner@users.noreply.github.com> 1792114271 +0200	commit: fix: refuse symlinked or writable-by-others install paths in the bridge installer (refs #6)

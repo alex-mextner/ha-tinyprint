@@ -1,0 +1,130 @@
+{
+  "title": "TinyPrint X6h",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect TinyPrint X6h",
+        "description": "Enter the Bluetooth address. No mobile app or pairing is required. Power on the printer before printing. For Cyrillic, provide a local Unicode TTF/OTF font path.",
+        "data": {
+          "address": "Bluetooth address",
+          "name": "Device name",
+          "font_path": "Local font path (optional)"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "TinyPrint X6h discovered",
+        "description": "Set up {name}? This does not print anything."
+      }
+    },
+    "error": {
+      "invalid_address": "Enter an address in the form AA:BB:CC:DD:EE:FF"
+    },
+    "abort": {
+      "already_configured": "This printer is already configured",
+      "not_supported": "This Bluetooth device is not a supported X6h printer",
+      "invalid_address": "Invalid Bluetooth MAC address in configuration."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Printing options",
+        "description": "Bridge settings are only available to administrators. Switching back to native Bluetooth removes the stored bridge address and token.",
+        "data": {
+          "transport": "Connection to the printer",
+          "bridge_url": "Bridge URL",
+          "bridge_token": "Bridge access token",
+          "font_path": "Local Unicode TTF/OTF font path"
+        },
+        "data_description": {
+          "transport": "Native uses Bluetooth of this Home Assistant host or ESPHome proxies. Bridge sends the rendered label to a TinyPrint bridge on a nearby Linux host.",
+          "bridge_url": "Address of the bridge, for example http://100.64.0.5:8765. Use the Tailscale or LAN address the bridge listens on.",
+          "bridge_token": "Leave blank to keep the saved token. On the bridge host, read the file named by TINYPRINT_BRIDGE_TOKEN_FILE in bridge.env (see docs/bridge.md)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Enter an http:// or https:// address with a host and optional port, without a path, login or query",
+      "invalid_token": "The token must be at least 32 printable characters without spaces",
+      "token_required": "Enter the bridge access token",
+      "cannot_connect": "The bridge did not answer. Check that it is running and reachable from Home Assistant",
+      "invalid_auth": "The bridge rejected the access token"
+    }
+  },
+  "entity": {
+    "button": {
+      "test_print": {
+        "name": "Test print"
+      }
+    },
+    "sensor": {
+      "job_status": {
+        "name": "Print job",
+        "state": {
+          "idle": "Idle",
+          "rendering": "Rendering",
+          "connecting": "Connecting",
+          "printing": "Sending",
+          "sent": "Sent (not physically confirmed)",
+          "error": "Error"
+        }
+      }
+    }
+  },
+  "services": {
+    "print_text": {
+      "name": "Print text",
+      "description": "Print wrapped text as a bitmap. The response confirms transport only, not physical paper output.",
+      "fields": {
+        "text": {
+          "name": "Text",
+          "description": "Plain text, up to 3000 characters; limited to 2048 rendered rows."
+        },
+        "font_size": {
+          "name": "Font size",
+          "description": "Font size in pixels (12 to 64)."
+        },
+        "device_id": {
+          "name": "Printer",
+          "description": "Required when multiple TinyPrint printers are configured."
+        }
+      }
+    },
+    "print_qr": {
+      "name": "Print QR code",
+      "description": "Print a QR code without interpolation, including its quiet zone.",
+      "fields": {
+        "text": {
+          "name": "QR data",
+          "description": "Up to 500 characters; dense codes that cannot fit are rejected."
+        },
+        "device_id": {
+          "name": "Printer",
+          "description": "Required when multiple TinyPrint printers are configured."
+        }
+      }
+    },
+    "print_image": {
+      "name": "Print image",
+      "description": "Print a local image from an allowed Home Assistant path. Remote URLs are not accepted.",
+      "fields": {
+        "path": {
+          "name": "Image path",
+          "description": "Local image, at most 4 MiB and 4 million source pixels, 2048 output rows."
+        },
+        "device_id": {
+          "name": "Printer",
+          "description": "Required when multiple TinyPrint printers are configured."
+        }
+      }
+    }
+  },
+  "selector": {
+    "transport": {
+      "options": {
+        "native": "Native Bluetooth",
+        "bridge": "TinyPrint bridge"
+      }
+    }
+  }
+}

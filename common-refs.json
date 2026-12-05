@@ -1,0 +1,149 @@
+[
+  {
+    "path": "HEAD",
+    "archive_path": "payload/28/28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+    "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80",
+    "oid": "b870d82622c1a9ca6bcaf5df639680424a1904b0",
+    "bytes": 21
+  },
+  {
+    "path": "packed-refs",
+    "archive_path": "payload/a6/a6e5121d5b0bba48755836190bcd6b2d90282d3f9df9e13c613a46fba80cf711",
+    "sha256": "a6e5121d5b0bba48755836190bcd6b2d90282d3f9df9e13c613a46fba80cf711",
+    "oid": "702dceb177b8f3197d341ea64976e4cb2a40c5b5",
+    "bytes": 185
+  },
+  {
+    "path": "refs/heads/feat/16-local-le",
+    "archive_path": "payload/7a/7a8b63b2c227020cabdc26a22071496507272921685acfb82a6ef5d57eec7346",
+    "sha256": "7a8b63b2c227020cabdc26a22071496507272921685acfb82a6ef5d57eec7346",
+    "oid": "6451dabd32e5217d8af1b26d2716f58ad95ea93a",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/feat/18-esphome-proxy-transport",
+    "archive_path": "payload/2d/2d048f83c242bc1c03350cac7d3c70d44f80fbdf24fe8d2eb6dd4dcfee5af0db",
+    "sha256": "2d048f83c242bc1c03350cac7d3c70d44f80fbdf24fe8d2eb6dd4dcfee5af0db",
+    "oid": "a8320b6a96b74ab73423b4f3ba501199ee4ee6de",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/feat/23-tail-feed",
+    "archive_path": "payload/c4/c46be69a5b5e2f91b91d505d8f922f50c33a58732540dcd751936032b2e5d166",
+    "sha256": "c46be69a5b5e2f91b91d505d8f922f50c33a58732540dcd751936032b2e5d166",
+    "oid": "428e068a0119d8d638b4c7136a14740e643f82cf",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/feat/bridge-transport",
+    "archive_path": "payload/18/183d9d3b484dd51a19373fc0a736893315f08baf7959028e3db6f74d07c2f80e",
+    "sha256": "183d9d3b484dd51a19373fc0a736893315f08baf7959028e3db6f74d07c2f80e",
+    "oid": "edbb042282318a2b2754b49c920bf13509b69e91",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/feat/esphome-proxy-transport",
+    "archive_path": "payload/11/11a6630be3f0e89437dc7f3e5e6274979200ad016b9416b5448c2fd1fb0865c0",
+    "sha256": "11a6630be3f0e89437dc7f3e5e6274979200ad016b9416b5448c2fd1fb0865c0",
+    "oid": "92486fb1fd20b1a15437507c38fc6a82daf802bc",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/fix/4-final-cancel",
+    "archive_path": "payload/8b/8b94f6bfa9375ef118831af2f261d1be6f77c3c61bb2b8419004b3f623a962bd",
+    "sha256": "8b94f6bfa9375ef118831af2f261d1be6f77c3c61bb2b8419004b3f623a962bd",
+    "oid": "a0dacb9d5006a1294dab44fa9e156d4d14b4399a",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/fix/4-studio-review",
+    "archive_path": "payload/f7/f774dfbbed880ae01198735ed6a88492f37b235091a552bd9c8f7028c580f82b",
+    "sha256": "f774dfbbed880ae01198735ed6a88492f37b235091a552bd9c8f7028c580f82b",
+    "oid": "18f85dcbee038babe858f5d11251b829c977992a",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/fix/6-installer-security",
+    "archive_path": "payload/80/80a99382c046ae2d129226377b1d640f7094f19f96b668179977b5e9fa204067",
+    "sha256": "80a99382c046ae2d129226377b1d640f7094f19f96b668179977b5e9fa204067",
+    "oid": "5719232c2148be3f49e778f82a23f8c373941bcf",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/fix/hacs-validation",
+    "archive_path": "payload/c7/c7a50f18d46d18c45bfcb39aef1ee80fd243472d347cda604cb7c90a86c7a22a",
+    "sha256": "c7a50f18d46d18c45bfcb39aef1ee80fd243472d347cda604cb7c90a86c7a22a",
+    "oid": "81c730576c3d6a01744f9bc8e19747ae593b9848",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/initial-integration",
+    "archive_path": "payload/f3/f3a8af4c0a94483423f0d333e4594ad52b634fb1dc2f06ed627cd68fddeb77d0",
+    "sha256": "f3a8af4c0a94483423f0d333e4594ad52b634fb1dc2f06ed627cd68fddeb77d0",
+    "oid": "03925dd21145e9c23907426b7785174f911c6179",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/main",
+    "archive_path": "payload/c1/c1c58100c89f1c7b43504603ef1aabce9965655289b1e05bfde7a47fda070473",
+    "sha256": "c1c58100c89f1c7b43504603ef1aabce9965655289b1e05bfde7a47fda070473",
+    "oid": "089c6a348d6f9372444423f3fdf2619b165d8d3b",
+    "bytes": 41
+  },
+  {
+    "path": "refs/heads/studio-core",
+    "archive_path": "payload/f2/f2da9df3eacce894bbc8f3f0b30fbf4769bcc883592fd1604ba737d345348d9f",
+    "sha256": "f2da9df3eacce894bbc8f3f0b30fbf4769bcc883592fd1604ba737d345348d9f",
+    "oid": "5392ce676cc57431ab54c024cc259fe09be6fbc6",
+    "bytes": 41
+  },
+  {
+    "path": "refs/remotes/origin/HEAD",
+    "archive_path": "payload/c3/c3dacb2714156cb639b336896c8052f98a6908e1c57675d039ba37185bf60d97",
+    "sha256": "c3dacb2714156cb639b336896c8052f98a6908e1c57675d039ba37185bf60d97",
+    "oid": "504b4ad74e87918f5084ccb3b05feda66c6cf672",
+    "bytes": 45
+  },
+  {
+    "path": "refs/remotes/origin/feat/16-local-le",
+    "archive_path": "payload/7a/7a8b63b2c227020cabdc26a22071496507272921685acfb82a6ef5d57eec7346",
+    "sha256": "7a8b63b2c227020cabdc26a22071496507272921685acfb82a6ef5d57eec7346",
+    "oid": "6451dabd32e5217d8af1b26d2716f58ad95ea93a",
+    "bytes": 41
+  },
+  {
+    "path": "refs/remotes/origin/feat/4-print-studio",
+    "archive_path": "payload/8b/8b94f6bfa9375ef118831af2f261d1be6f77c3c61bb2b8419004b3f623a962bd",
+    "sha256": "8b94f6bfa9375ef118831af2f261d1be6f77c3c61bb2b8419004b3f623a962bd",
+    "oid": "a0dacb9d5006a1294dab44fa9e156d4d14b4399a",
+    "bytes": 41
+  },
+  {
+    "path": "refs/remotes/origin/feat/bridge-transport",
+    "archive_path": "payload/18/183d9d3b484dd51a19373fc0a736893315f08baf7959028e3db6f74d07c2f80e",
+    "sha256": "183d9d3b484dd51a19373fc0a736893315f08baf7959028e3db6f74d07c2f80e",
+    "oid": "edbb042282318a2b2754b49c920bf13509b69e91",
+    "bytes": 41
+  },
+  {
+    "path": "refs/remotes/origin/fix/6-installer-security",
+    "archive_path": "payload/80/80a99382c046ae2d129226377b1d640f7094f19f96b668179977b5e9fa204067",
+    "sha256": "80a99382c046ae2d129226377b1d640f7094f19f96b668179977b5e9fa204067",
+    "oid": "5719232c2148be3f49e778f82a23f8c373941bcf",
+    "bytes": 41
+  },
+  {
+    "path": "refs/remotes/origin/initial-integration",
+    "archive_path": "payload/c1/c1c58100c89f1c7b43504603ef1aabce9965655289b1e05bfde7a47fda070473",
+    "sha256": "c1c58100c89f1c7b43504603ef1aabce9965655289b1e05bfde7a47fda070473",
+    "oid": "089c6a348d6f9372444423f3fdf2619b165d8d3b",
+    "bytes": 41
+  },
+  {
+    "path": "refs/remotes/origin/studio-core",
+    "archive_path": "payload/f2/f2da9df3eacce894bbc8f3f0b30fbf4769bcc883592fd1604ba737d345348d9f",
+    "sha256": "f2da9df3eacce894bbc8f3f0b30fbf4769bcc883592fd1604ba737d345348d9f",
+    "oid": "5392ce676cc57431ab54c024cc259fe09be6fbc6",
+    "bytes": 41
+  }
+]

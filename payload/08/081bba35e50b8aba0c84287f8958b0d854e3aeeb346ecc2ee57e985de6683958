@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 75e32ba0bdaabb6396589425564088d4221be412 Alex Ultra <alex-mextner@users.noreply.github.com> 1792104105 +0200
+75e32ba0bdaabb6396589425564088d4221be412 75e32ba0bdaabb6396589425564088d4221be412 Alex Ultra <alex-mextner@users.noreply.github.com> 1792104106 +0200	reset: moving to HEAD
+75e32ba0bdaabb6396589425564088d4221be412 55344a217837629d8c4060dee6418f6851b49ef4 Alex Ultra <alex-mextner@users.noreply.github.com> 1792105676 +0200	commit: fix: keep actionable printer errors and neutral cancel message; format tests (refs #4)
+55344a217837629d8c4060dee6418f6851b49ef4 fa22083184368993c6015310ec49e57d08b63293 Alex Ultra <alex-mextner@users.noreply.github.com> 1792109691 +0200	commit: fix: drain cancelled render before releasing the printer; ignore hidden panel controls (refs #4)

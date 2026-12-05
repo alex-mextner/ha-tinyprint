@@ -1,0 +1,2441 @@
+{
+  "id": "39611c114a6a",
+  "original_path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport",
+  "source_root_signature": {
+    "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport",
+    "mode": 509,
+    "kind": "directory",
+    "device": 2081,
+    "inode": 9060074,
+    "bytes": 4096,
+    "blocks": 8,
+    "mtime_ns": 1792682031868505940,
+    "ctime_ns": 1793550732231587773
+  },
+  "original_gitfile": "gitdir: /home/ultra/xp/ha-tinyprint/.git/worktrees/bridge-transport",
+  "metadata_mapping": {
+    "common_dir": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git",
+    "physical_gitdir": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport",
+    "gitdir_original": "/home/ultra/xp/ha-tinyprint/.worktrees/bridge-transport/.git",
+    "head_file": "ref: refs/heads/feat/bridge-transport",
+    "remotes": {
+      "origin": "https://github.com/alex-mextner/ha-tinyprint.git"
+    },
+    "mapping_proof": {
+      "old_prefix": "/home/ultra",
+      "copied_prefix": "/mnt/wd500/home-offload",
+      "exact_reciprocal_gitfile": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/.git"
+    }
+  },
+  "head": "87a4486ac28e29516a018fbf6939e838a07f285d",
+  "original_branch": "ref: refs/heads/feat/bridge-transport",
+  "files": [
+    {
+      "path": "README.md",
+      "archive_path": "payload/cf/cf69934b5175e6e1b0f9d09c2f1d586f333e8410b1355557e542f226525da48b",
+      "sha256": "cf69934b5175e6e1b0f9d09c2f1d586f333e8410b1355557e542f226525da48b",
+      "oid": "216d8b9471ec0d8629f1213a830f8cac416897c8",
+      "bytes": 6487,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/README.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061412,
+        "bytes": 6487,
+        "blocks": 16,
+        "mtime_ns": 1792115654900551112,
+        "ctime_ns": 1793550732230244746,
+        "relative": "README.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "archive_path": "payload/85/85e9e7ca9c8ca9432484651915c3d1c4b1ddb5f4b2dc7b07f4994a3b387c6dd2",
+      "sha256": "85e9e7ca9c8ca9432484651915c3d1c4b1ddb5f4b2dc7b07f4994a3b387c6dd2",
+      "oid": "76e559d14cf3c009622f15cff7cbdd4428d77db1",
+      "bytes": 1067,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/LICENSE",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061411,
+        "bytes": 1067,
+        "blocks": 8,
+        "mtime_ns": 1792108136953317283,
+        "ctime_ns": 1793550732229054726,
+        "relative": "LICENSE"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": ".gitignore",
+      "archive_path": "payload/d3/d3ab47a215a7ae45be12fdc2666d8148492b2bf4ba3421515e813e304a8a9363",
+      "sha256": "d3ab47a215a7ae45be12fdc2666d8148492b2bf4ba3421515e813e304a8a9363",
+      "oid": "2e7b24db169ab245ef7a490f381c206201765b8d",
+      "bytes": 83,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/.gitignore",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061410,
+        "bytes": 83,
+        "blocks": 8,
+        "mtime_ns": 1792108136952317269,
+        "ctime_ns": 1793550732228821464,
+        "relative": ".gitignore"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "hacs.json",
+      "archive_path": "payload/32/328ce52ca5b451606d69862993f881217c0091ad0f73f5b5cdca2bf538235e9f",
+      "sha256": "328ce52ca5b451606d69862993f881217c0091ad0f73f5b5cdca2bf538235e9f",
+      "oid": "54fa3f7bd98bc027cab562ee3e609adb7c4a72c8",
+      "bytes": 52,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/hacs.json",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061413,
+        "bytes": 52,
+        "blocks": 8,
+        "mtime_ns": 1792108137136319761,
+        "ctime_ns": 1793550732230507342,
+        "relative": "hacs.json"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "pyproject.toml",
+      "archive_path": "payload/32/32e2e72d2ffd9520147dec0846875221a9e59f74af08611be232361240288b88",
+      "sha256": "32e2e72d2ffd9520147dec0846875221a9e59f74af08611be232361240288b88",
+      "oid": "903bdd65c69f89ae74922038caa7c15e2c7cc905",
+      "bytes": 204,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/pyproject.toml",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061414,
+        "bytes": 204,
+        "blocks": 8,
+        "mtime_ns": 1792109964062040464,
+        "ctime_ns": 1793550732230620015,
+        "relative": "pyproject.toml"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "task.yaml",
+      "archive_path": "payload/2f/2f1e574e5b1590c6297a445d52a3d2017c12025b98b82d2b336f9689d0d50c40",
+      "sha256": "2f1e574e5b1590c6297a445d52a3d2017c12025b98b82d2b336f9689d0d50c40",
+      "oid": "d8a1345310bcc96669b9414215257818e7ff554f",
+      "bytes": 76,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/task.yaml",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061415,
+        "bytes": 76,
+        "blocks": 8,
+        "mtime_ns": 1792150757369511561,
+        "ctime_ns": 1793550732230721062,
+        "relative": "task.yaml"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": ".git",
+      "archive_path": "payload/25/25621f472f90e315face0eb4ec4c49d06a3ecfd2f8bd2be5307023b2a6c4be56",
+      "sha256": "25621f472f90e315face0eb4ec4c49d06a3ecfd2f8bd2be5307023b2a6c4be56",
+      "oid": "78d04aa47f183cc53cf40506155a23dc9cdc68e3",
+      "bytes": 68,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/.git",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061409,
+        "bytes": 68,
+        "blocks": 8,
+        "mtime_ns": 1792682031869367372,
+        "ctime_ns": 1793550732228500655,
+        "relative": ".git"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "archive_path": "payload/2d/2d37935a2b8a40ffcfc6a0fc4d3dc132b08f789b41d4e21557083278c2663db7",
+      "sha256": "2d37935a2b8a40ffcfc6a0fc4d3dc132b08f789b41d4e21557083278c2663db7",
+      "oid": "0748ab59a735e2d7bb24b3e64568ca0e940af566",
+      "bytes": 2617,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/.github/workflows/validate.yml",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061416,
+        "bytes": 2617,
+        "blocks": 8,
+        "mtime_ns": 1792110440034907260,
+        "ctime_ns": 1793550732230877487,
+        "relative": ".github/workflows/validate.yml"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/studio.md",
+      "archive_path": "payload/db/db961a62317d8b406cb81b2d6eda016ccdda5d61e5577fe6cca8bd70c470c325",
+      "sha256": "db961a62317d8b406cb81b2d6eda016ccdda5d61e5577fe6cca8bd70c470c325",
+      "oid": "809bee40dac205043b1e8268d3f80ce91cdbe94a",
+      "bytes": 9994,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/studio.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061454,
+        "bytes": 9994,
+        "blocks": 24,
+        "mtime_ns": 1792115655370557454,
+        "ctime_ns": 1793550732301146160,
+        "relative": "docs/studio.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/bridge.md",
+      "archive_path": "payload/a1/a191f9fc1948c8aafdb11d7d919864de8af374272912508c454e608733ff37fc",
+      "sha256": "a191f9fc1948c8aafdb11d7d919864de8af374272912508c454e608733ff37fc",
+      "oid": "708c899bd00baf64d301a063aa37eb8331eac3f0",
+      "bytes": 12029,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/bridge.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061453,
+        "bytes": 12029,
+        "blocks": 24,
+        "mtime_ns": 1792115059411516613,
+        "ctime_ns": 1793550732300931065,
+        "relative": "docs/bridge.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/superpowers/review-resolution.md",
+      "archive_path": "payload/bc/bc9205a19f617cc205be6e35c7643114b74218574c0beebd2dca6ac6684926ef",
+      "sha256": "bc9205a19f617cc205be6e35c7643114b74218574c0beebd2dca6ac6684926ef",
+      "oid": "30d0a1f00bb690302eccb9ca387ffdc8217b7308",
+      "bytes": 1301,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/review-resolution.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061455,
+        "bytes": 1301,
+        "blocks": 8,
+        "mtime_ns": 1792108137093319178,
+        "ctime_ns": 1793550732301697146,
+        "relative": "docs/superpowers/review-resolution.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-16-tinyprint-bridge-design.md",
+      "archive_path": "payload/ea/ea7214933adeeb0610d981509226056a56b9cc8766dda15f4f92b86f9b4c59e4",
+      "sha256": "ea7214933adeeb0610d981509226056a56b9cc8766dda15f4f92b86f9b4c59e4",
+      "oid": "aa0221ef40314c97d7532cc1ff42b03c600d1ee5",
+      "bytes": 5800,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/specs/2026-10-16-tinyprint-bridge-design.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061459,
+        "bytes": 5800,
+        "blocks": 16,
+        "mtime_ns": 1792108395568843293,
+        "ctime_ns": 1793550732305370045,
+        "relative": "docs/superpowers/specs/2026-10-16-tinyprint-bridge-design.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-14-tinyprint-design.md",
+      "archive_path": "payload/21/215f779d224e1b2e8438adb35e105760ef3fe15144738ae746a1b1de34f1630a",
+      "sha256": "215f779d224e1b2e8438adb35e105760ef3fe15144738ae746a1b1de34f1630a",
+      "oid": "afb7c3f10b4ac64aac3ddc5d814c8aa98023b453",
+      "bytes": 2193,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/specs/2026-10-14-tinyprint-design.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061458,
+        "bytes": 2193,
+        "blocks": 8,
+        "mtime_ns": 1792108137122319571,
+        "ctime_ns": 1793550732305011568,
+        "relative": "docs/superpowers/specs/2026-10-14-tinyprint-design.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-16-tinyprint-bridge.md",
+      "archive_path": "payload/b6/b6abacb219bc1bee088e45956b09ed5f61e925e6620a8c0e2d38c642f72a73d5",
+      "sha256": "b6abacb219bc1bee088e45956b09ed5f61e925e6620a8c0e2d38c642f72a73d5",
+      "oid": "24771ee30ac0771a520aded37b1f98c0ff92441a",
+      "bytes": 1058,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/plans/2026-10-16-tinyprint-bridge.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061457,
+        "bytes": 1058,
+        "blocks": 8,
+        "mtime_ns": 1792108443113493871,
+        "ctime_ns": 1793550732302512063,
+        "relative": "docs/superpowers/plans/2026-10-16-tinyprint-bridge.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-14-tinyprint.md",
+      "archive_path": "payload/da/da1192915a9865a98cfb950e481994437457c67fec3d93dc15b9450afdf145a0",
+      "sha256": "da1192915a9865a98cfb950e481994437457c67fec3d93dc15b9450afdf145a0",
+      "oid": "7d097c6391c8f8ba77b02d14922e625db67053c4",
+      "bytes": 982,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/plans/2026-10-14-tinyprint.md",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061456,
+        "bytes": 982,
+        "blocks": 8,
+        "mtime_ns": 1792108137093319178,
+        "ctime_ns": 1793550732302210173,
+        "relative": "docs/superpowers/plans/2026-10-14-tinyprint.md"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/att_fake.py",
+      "archive_path": "payload/17/173a6da5bccf3407076bbea4f4c565c864ddd5c7062ce8bff3e099326123a048",
+      "sha256": "173a6da5bccf3407076bbea4f4c565c864ddd5c7062ce8bff3e099326123a048",
+      "oid": "aca568d059f8c636a4240880c64392cdc73fd35f",
+      "bytes": 10926,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/att_fake.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061460,
+        "bytes": 10926,
+        "blocks": 24,
+        "mtime_ns": 1792108972366817034,
+        "ctime_ns": 1793550732305872695,
+        "relative": "tests/att_fake.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_core.py",
+      "archive_path": "payload/24/2453d16b60974f68969f412f0422aa2071689a3947a4eee48a6c0652c3104a73",
+      "sha256": "2453d16b60974f68969f412f0422aa2071689a3947a4eee48a6c0652c3104a73",
+      "oid": "b882c57b44fe49c6619009c45ce5e3f3bed505b4",
+      "bytes": 4740,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_core.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061472,
+        "bytes": 4740,
+        "blocks": 16,
+        "mtime_ns": 1792108137202320655,
+        "ctime_ns": 1793550732333723510,
+        "relative": "tests/test_core.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_installer.py",
+      "archive_path": "payload/16/16c42b817bc0b581645b79f663d3627b301207288e02f9e2985d29b8d32811e7",
+      "sha256": "16c42b817bc0b581645b79f663d3627b301207288e02f9e2985d29b8d32811e7",
+      "oid": "9b0ab6a47744072957ba562a236a240243c4540c",
+      "bytes": 16015,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_installer.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061467,
+        "bytes": 16015,
+        "blocks": 32,
+        "mtime_ns": 1792114387442451374,
+        "ctime_ns": 1793550732327578025,
+        "relative": "tests/test_bridge_installer.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_studio_render.py",
+      "archive_path": "payload/99/99c34bb9d71b3a73e60952f95ac1db3b8433941973ab147413081f8e6316df50",
+      "sha256": "99c34bb9d71b3a73e60952f95ac1db3b8433941973ab147413081f8e6316df50",
+      "oid": "fa891126bdbd81f38826f8bc61277dc79099430f",
+      "bytes": 6197,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_studio_render.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061478,
+        "bytes": 6197,
+        "blocks": 16,
+        "mtime_ns": 1792108137253321345,
+        "ctime_ns": 1793550732345469158,
+        "relative": "tests/test_studio_render.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_wire.py",
+      "archive_path": "payload/b6/b6dc38949fd43e9b41dc752ce5bd0b009d9382dc8e9da648304579239171625f",
+      "sha256": "b6dc38949fd43e9b41dc752ce5bd0b009d9382dc8e9da648304579239171625f",
+      "oid": "96779521355b8178979e4dafaeaf0010ae31cc4f",
+      "bytes": 10021,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_wire.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061471,
+        "bytes": 10021,
+        "blocks": 24,
+        "mtime_ns": 1792111017736820633,
+        "ctime_ns": 1793550732333542042,
+        "relative": "tests/test_bridge_wire.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_ha.py",
+      "archive_path": "payload/25/259f581e1e3c19daeb3850dde837a272b006cd5a7bf8c648248999ef8c69d330",
+      "sha256": "259f581e1e3c19daeb3850dde837a272b006cd5a7bf8c648248999ef8c69d330",
+      "oid": "f7eeb7338b9a4f0ae87dbfe63eae76ab3878e3d2",
+      "bytes": 13374,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_ha.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061474,
+        "bytes": 13374,
+        "blocks": 32,
+        "mtime_ns": 1792116050391887621,
+        "ctime_ns": 1793550732336976678,
+        "relative": "tests/test_ha.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_ha_bridge_e2e.py",
+      "archive_path": "payload/55/5534cf0ff9061904fc901fe4e666bccb8a67f8e50bb5e4c8ce16f21defa81b08",
+      "sha256": "5534cf0ff9061904fc901fe4e666bccb8a67f8e50bb5e4c8ce16f21defa81b08",
+      "oid": "87821f48833fee8ace5ef8fb59a72a4593e72bd2",
+      "bytes": 5532,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_ha_bridge_e2e.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061476,
+        "bytes": 5532,
+        "blocks": 16,
+        "mtime_ns": 1792109735447672762,
+        "ctime_ns": 1793550732340574697,
+        "relative": "tests/test_ha_bridge_e2e.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_ha_studio.py",
+      "archive_path": "payload/50/50242b353e12f1803f6af281dfbe5f3ff60110ecf49833c1f871cc0891e6efa0",
+      "sha256": "50242b353e12f1803f6af281dfbe5f3ff60110ecf49833c1f871cc0891e6efa0",
+      "oid": "553f81d2244df8711b907b69bfffac413f9a8052",
+      "bytes": 21247,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_ha_studio.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061477,
+        "bytes": 21247,
+        "blocks": 48,
+        "mtime_ns": 1792116050391887621,
+        "ctime_ns": 1793550732341242815,
+        "relative": "tests/test_ha_studio.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/shared_loader.py",
+      "archive_path": "payload/89/89b1dc447f9284991763847a5448f77344740d6be890efb8b35d11966d18176d",
+      "sha256": "89b1dc447f9284991763847a5448f77344740d6be890efb8b35d11966d18176d",
+      "oid": "095021caa08e9124ba20a82bb1300281a5ccc7a0",
+      "bytes": 709,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/shared_loader.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061463,
+        "bytes": 709,
+        "blocks": 8,
+        "mtime_ns": 1792108678918720522,
+        "ctime_ns": 1793550732310810784,
+        "relative": "tests/shared_loader.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_client.py",
+      "archive_path": "payload/8f/8f248c3fd9c18b077336ccaaaec1b02ae93c8129fc094f51e22f301e9a51fb52",
+      "sha256": "8f248c3fd9c18b077336ccaaaec1b02ae93c8129fc094f51e22f301e9a51fb52",
+      "oid": "5c12a71858551d02c71c410ad129f116ed2196a9",
+      "bytes": 17686,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_client.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061465,
+        "bytes": 17686,
+        "blocks": 40,
+        "mtime_ns": 1792113791874425601,
+        "ctime_ns": 1793550732316042304,
+        "relative": "tests/test_bridge_client.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_config.py",
+      "archive_path": "payload/45/45d13b73f62f8a88000f122356ea83c0343eafde967a8be559723cc67d5723a2",
+      "sha256": "45d13b73f62f8a88000f122356ea83c0343eafde967a8be559723cc67d5723a2",
+      "oid": "161cd6a01a27c4d14b9641b92d1501f91a7d12a1",
+      "bytes": 5286,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_config.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061466,
+        "bytes": 5286,
+        "blocks": 16,
+        "mtime_ns": 1792109661396133580,
+        "ctime_ns": 1793550732316409365,
+        "relative": "tests/test_bridge_config.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_jobs.py",
+      "archive_path": "payload/3c/3c228b8827858426005b5eea6ed59677b338650534584392b84b7705142d7664",
+      "sha256": "3c228b8827858426005b5eea6ed59677b338650534584392b84b7705142d7664",
+      "oid": "d8f576eec8b6b34e2fcbf34b64be204d53309474",
+      "bytes": 18343,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_jobs.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061468,
+        "bytes": 18343,
+        "blocks": 40,
+        "mtime_ns": 1792115032225149822,
+        "ctime_ns": 1793550732330403005,
+        "relative": "tests/test_bridge_jobs.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_link.py",
+      "archive_path": "payload/ce/cecb8353b6c7896eb2cfabb7b74dcf436dff2aa749931d06766ae14c46043d46",
+      "sha256": "cecb8353b6c7896eb2cfabb7b74dcf436dff2aa749931d06766ae14c46043d46",
+      "oid": "1d56c448ac47fbd83a90ec7fb507fe7d4d2fc623",
+      "bytes": 6242,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_link.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061469,
+        "bytes": 6242,
+        "blocks": 16,
+        "mtime_ns": 1792109356918191819,
+        "ctime_ns": 1793550732331355012,
+        "relative": "tests/test_bridge_link.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/bridge_fake.py",
+      "archive_path": "payload/be/be455289344cb15a9095673f5f7a57914615192638f5d713f547cffca33c4308",
+      "sha256": "be455289344cb15a9095673f5f7a57914615192638f5d713f547cffca33c4308",
+      "oid": "d010e2fb35ddd4cda3881a1a60492766aa24f02e",
+      "bytes": 5478,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/bridge_fake.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061461,
+        "bytes": 5478,
+        "blocks": 16,
+        "mtime_ns": 1792111057926371149,
+        "ctime_ns": 1793550732306218338,
+        "relative": "tests/bridge_fake.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_transport.py",
+      "archive_path": "payload/a0/a0b39ec0b2d3e02a5870415f02478209170ef0be8bec780086642dad5b2e6a96",
+      "sha256": "a0b39ec0b2d3e02a5870415f02478209170ef0be8bec780086642dad5b2e6a96",
+      "oid": "e3e06656d7a0bc1b109aca4d4353db39f1baf099",
+      "bytes": 5365,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_transport.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061479,
+        "bytes": 5365,
+        "blocks": 16,
+        "mtime_ns": 1792108137255321372,
+        "ctime_ns": 1793550732346145485,
+        "relative": "tests/test_transport.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_ha_bridge.py",
+      "archive_path": "payload/45/459babe8896f993d8fc777ebd3d916950bda8070e01207b2f1c6a617ea4afa9a",
+      "sha256": "459babe8896f993d8fc777ebd3d916950bda8070e01207b2f1c6a617ea4afa9a",
+      "oid": "deac1ebba3e485754e05995e5e9146e3745362d4",
+      "bytes": 30982,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_ha_bridge.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061475,
+        "bytes": 30982,
+        "blocks": 64,
+        "mtime_ns": 1792113848528189057,
+        "ctime_ns": 1793550732337782053,
+        "relative": "tests/test_ha_bridge.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/browser_studio.py",
+      "archive_path": "payload/e0/e0e1856df8eecd576e255d7e3d69b8b8a745a00084083645e89709116980611f",
+      "sha256": "e0e1856df8eecd576e255d7e3d69b8b8a745a00084083645e89709116980611f",
+      "oid": "092b2b41d4f3914e63af72ca681647eabd328afd",
+      "bytes": 13056,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/browser_studio.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061462,
+        "bytes": 13056,
+        "blocks": 32,
+        "mtime_ns": 1792109964062040464,
+        "ctime_ns": 1793550732310295924,
+        "relative": "tests/browser_studio.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_bridge_server.py",
+      "archive_path": "payload/57/57e94cfe59b29aaf66470cf836f3acdb636d1c236678269bea649f39ad4956f0",
+      "sha256": "57e94cfe59b29aaf66470cf836f3acdb636d1c236678269bea649f39ad4956f0",
+      "oid": "5e96af1ed2e49633f91334e43b682dc27f7a9349",
+      "bytes": 16223,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_bridge_server.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061470,
+        "bytes": 16223,
+        "blocks": 32,
+        "mtime_ns": 1792115655838563768,
+        "ctime_ns": 1793550732333190482,
+        "relative": "tests/test_bridge_server.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_frame_counter.py",
+      "archive_path": "payload/61/61910c138399aa9b0cff9b4bb6983126f856f496ead996bb8756dc8a38c690ad",
+      "sha256": "61910c138399aa9b0cff9b4bb6983126f856f496ead996bb8756dc8a38c690ad",
+      "oid": "061a7c7379e2da276a580013c485a92d0b3003db",
+      "bytes": 1539,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_frame_counter.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061473,
+        "bytes": 1539,
+        "blocks": 8,
+        "mtime_ns": 1792108722150312083,
+        "ctime_ns": 1793550732333859433,
+        "relative": "tests/test_frame_counter.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "tests/test_att.py",
+      "archive_path": "payload/6c/6c9156ca65456c8b89bfe73d11ddbe0a226360d39b730707ad482d0ec20232c7",
+      "sha256": "6c9156ca65456c8b89bfe73d11ddbe0a226360d39b730707ad482d0ec20232c7",
+      "oid": "8552475198db219eca0d16b6a12bb8f0a6109329",
+      "bytes": 27653,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests/test_att.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061464,
+        "bytes": 27653,
+        "blocks": 56,
+        "mtime_ns": 1792108972364295924,
+        "ctime_ns": 1793550732314132372,
+        "relative": "tests/test_att.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint-bridge.service",
+      "archive_path": "payload/78/789f972749f8aa27d33c967868b12f002320bb2d692c944baa81f39808b31b5d",
+      "sha256": "789f972749f8aa27d33c967868b12f002320bb2d692c944baa81f39808b31b5d",
+      "oid": "3a65d85287078fd870c289cf56334b8c3f0b7b3a",
+      "bytes": 990,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint-bridge.service",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061418,
+        "bytes": 990,
+        "blocks": 8,
+        "mtime_ns": 1792109726607282814,
+        "ctime_ns": 1793550732231142667,
+        "relative": "bridge/tinyprint-bridge.service"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/install.sh",
+      "archive_path": "payload/8d/8d45a153508072cc8e34871393b1dbf04bc5a01e1b7e65e8206cc8915c3b9904",
+      "sha256": "8d45a153508072cc8e34871393b1dbf04bc5a01e1b7e65e8206cc8915c3b9904",
+      "oid": "116fac861d0d667d865e5e76ea21e9338239be3d",
+      "bytes": 8997,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/install.sh",
+        "mode": 509,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061417,
+        "bytes": 8997,
+        "blocks": 24,
+        "mtime_ns": 1792114769579606274,
+        "ctime_ns": 1793550732231044912,
+        "relative": "bridge/install.sh"
+      },
+      "git_mode": "100755"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/__main__.py",
+      "archive_path": "payload/8d/8ddb1e52253f78d14049d59c3025fb69a44121317198603abae346ad0a2ab03a",
+      "sha256": "8ddb1e52253f78d14049d59c3025fb69a44121317198603abae346ad0a2ab03a",
+      "oid": "6cecd76d0f2c32f8fca8541050a3646d247fdb4a",
+      "bytes": 1206,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/__main__.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061420,
+        "bytes": 1206,
+        "blocks": 8,
+        "mtime_ns": 1792109635656202742,
+        "ctime_ns": 1793550732231365387,
+        "relative": "bridge/tinyprint_bridge/__main__.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/__init__.py",
+      "archive_path": "payload/af/af886ac558dc50ffc3989bec8fe3361defcae06a915ef7e86d0c36a3177bc11e",
+      "sha256": "af886ac558dc50ffc3989bec8fe3361defcae06a915ef7e86d0c36a3177bc11e",
+      "oid": "c2e49dcf2d64a7a202c4ce5e632d5d9146c190cd",
+      "bytes": 122,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/__init__.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061419,
+        "bytes": 122,
+        "blocks": 8,
+        "mtime_ns": 1792109323598605844,
+        "ctime_ns": 1793550732231270465,
+        "relative": "bridge/tinyprint_bridge/__init__.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/jobs.py",
+      "archive_path": "payload/fc/fc32b7e899a359431f31a667fe5634b4aafb79fcea34b5f08319dcf505e7906d",
+      "sha256": "fc32b7e899a359431f31a667fe5634b4aafb79fcea34b5f08319dcf505e7906d",
+      "oid": "b0dc5cdcde9b6056d9c01eb0f914951cac550495",
+      "bytes": 15948,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/jobs.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061423,
+        "bytes": 15948,
+        "blocks": 32,
+        "mtime_ns": 1792115051656711258,
+        "ctime_ns": 1793550732237182021,
+        "relative": "bridge/tinyprint_bridge/jobs.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/link.py",
+      "archive_path": "payload/5c/5c66a4c15b9e62d86436f350a1a339d0eed1b5df84c05d2c3731543bf3f20410",
+      "sha256": "5c66a4c15b9e62d86436f350a1a339d0eed1b5df84c05d2c3731543bf3f20410",
+      "oid": "c33161bc460d479efc85acf4afba36f1e8a7a62f",
+      "bytes": 5212,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/link.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061424,
+        "bytes": 5212,
+        "blocks": 16,
+        "mtime_ns": 1792109394934656691,
+        "ctime_ns": 1793550732237476703,
+        "relative": "bridge/tinyprint_bridge/link.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/_shared.py",
+      "archive_path": "payload/b3/b370a50b1850c5ca38e5da1cbc7981a754e92b97c854deb626be3d1535eae7ee",
+      "sha256": "b370a50b1850c5ca38e5da1cbc7981a754e92b97c854deb626be3d1535eae7ee",
+      "oid": "68dd753da3dc4a55d243d2720d3a63d3a3bee5e6",
+      "bytes": 1636,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/_shared.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061421,
+        "bytes": 1636,
+        "blocks": 8,
+        "mtime_ns": 1792109324093613136,
+        "ctime_ns": 1793550732231490977,
+        "relative": "bridge/tinyprint_bridge/_shared.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/config.py",
+      "archive_path": "payload/44/44e7683876b32437b224ea5ee643a931ee4082e68b236224ec24c1c8dcc586d5",
+      "sha256": "44e7683876b32437b224ea5ee643a931ee4082e68b236224ec24c1c8dcc586d5",
+      "oid": "a0f4b325f997a7eee7fd6d9c82397f9987f082e5",
+      "bytes": 4520,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/config.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061422,
+        "bytes": 4520,
+        "blocks": 16,
+        "mtime_ns": 1792109765732249878,
+        "ctime_ns": 1793550732231587773,
+        "relative": "bridge/tinyprint_bridge/config.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "bridge/tinyprint_bridge/server.py",
+      "archive_path": "payload/3e/3e13cbc5ef41a29339da6856c336aee5dc1fe66bfffbe12ad7f1bda9d343487c",
+      "sha256": "3e13cbc5ef41a29339da6856c336aee5dc1fe66bfffbe12ad7f1bda9d343487c",
+      "oid": "ad2f1726ef6576f90f33452c0ca13e0f5c21f354",
+      "bytes": 7042,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge/server.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061425,
+        "bytes": 7042,
+        "blocks": 16,
+        "mtime_ns": 1792110265578741759,
+        "ctime_ns": 1793550732237692255,
+        "relative": "bridge/tinyprint_bridge/server.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/strings.json",
+      "archive_path": "payload/56/568557c8b4f0e477d699023d4bfad844a03d5eb7af6f983419cc02c8cf9ad721",
+      "sha256": "568557c8b4f0e477d699023d4bfad844a03d5eb7af6f983419cc02c8cf9ad721",
+      "oid": "4b7671496307afd859d37dcd257dd254765b5034",
+      "bytes": 4634,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/strings.json",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061444,
+        "bytes": 4634,
+        "blocks": 16,
+        "mtime_ns": 1792109964058040405,
+        "ctime_ns": 1793550732255922448,
+        "relative": "custom_components/tinyprint/strings.json"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/render.py",
+      "archive_path": "payload/f5/f5123fec0653a70f4b5840d23401b9cb5bf1445250c1773fda4de2dbbec1c227",
+      "sha256": "f5123fec0653a70f4b5840d23401b9cb5bf1445250c1773fda4de2dbbec1c227",
+      "oid": "5e5091f6d95a24a14d8362f0e1a6437763a22062",
+      "bytes": 5376,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/render.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061440,
+        "bytes": 5376,
+        "blocks": 16,
+        "mtime_ns": 1792108137040318461,
+        "ctime_ns": 1793550732255438923,
+        "relative": "custom_components/tinyprint/render.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/const.py",
+      "archive_path": "payload/ad/ad334b1a2e19e6cf7411f95791df5b972d6a79279874a149e5cf98c6e5b033bd",
+      "sha256": "ad334b1a2e19e6cf7411f95791df5b972d6a79279874a149e5cf98c6e5b033bd",
+      "oid": "aae4eeb7b28bead6e850b8ac08351016ee4e1cc6",
+      "bytes": 264,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/const.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061434,
+        "bytes": 264,
+        "blocks": 8,
+        "mtime_ns": 1792109964055040361,
+        "ctime_ns": 1793550732252578983,
+        "relative": "custom_components/tinyprint/const.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/bridge_wire.py",
+      "archive_path": "payload/c8/c880f4f1175ac0dcb1efc6156e7f4d9df05feb378eb2c0c81ec668d31d382cef",
+      "sha256": "c880f4f1175ac0dcb1efc6156e7f4d9df05feb378eb2c0c81ec668d31d382cef",
+      "oid": "067b3f3222c289cc6d7abb74c179db86fa62aa18",
+      "bytes": 9120,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/bridge_wire.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061430,
+        "bytes": 9120,
+        "blocks": 24,
+        "mtime_ns": 1792111039887273864,
+        "ctime_ns": 1793550732251971577,
+        "relative": "custom_components/tinyprint/bridge_wire.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/config_flow.py",
+      "archive_path": "payload/c9/c957d112a6fa384dc44ec1578105f2a32cd7488f81e76374b83b6241960b4326",
+      "sha256": "c957d112a6fa384dc44ec1578105f2a32cd7488f81e76374b83b6241960b4326",
+      "oid": "de847af6322f95d527695ab8de96795f1710cd71",
+      "bytes": 7610,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/config_flow.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061432,
+        "bytes": 7610,
+        "blocks": 16,
+        "mtime_ns": 1792109964055040361,
+        "ctime_ns": 1793550732252334262,
+        "relative": "custom_components/tinyprint/config_flow.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/connection.py",
+      "archive_path": "payload/74/74e8b15bbb5b4542f720783f14ecaa80736015f10558af3530151ec5987c110f",
+      "sha256": "74e8b15bbb5b4542f720783f14ecaa80736015f10558af3530151ec5987c110f",
+      "oid": "2fa18e7c8e6abf81f702873ae393165a00009a79",
+      "bytes": 2003,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/connection.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061433,
+        "bytes": 2003,
+        "blocks": 8,
+        "mtime_ns": 1792116050391887621,
+        "ctime_ns": 1793550732252485353,
+        "relative": "custom_components/tinyprint/connection.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/__init__.py",
+      "archive_path": "payload/71/71dac0a147e2203ea1aa36f152a9c0d752d9fd6212e3a6545c10c595b379d36a",
+      "sha256": "71dac0a147e2203ea1aa36f152a9c0d752d9fd6212e3a6545c10c595b379d36a",
+      "oid": "56952cda6ff504cd0b9598defed10046d93e1195",
+      "bytes": 4725,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/__init__.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061426,
+        "bytes": 4725,
+        "blocks": 16,
+        "mtime_ns": 1792109964055040361,
+        "ctime_ns": 1793550732238093193,
+        "relative": "custom_components/tinyprint/__init__.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/manifest.json",
+      "archive_path": "payload/50/50a8bf1f89effdda499ce21a7ad4726d3c2040590ff8a7b14ff362dc2a0a47be",
+      "sha256": "50a8bf1f89effdda499ce21a7ad4726d3c2040590ff8a7b14ff362dc2a0a47be",
+      "oid": "58eb8a06528660951517d0a24ab74c2246f06cc6",
+      "bytes": 742,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/manifest.json",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061438,
+        "bytes": 742,
+        "blocks": 8,
+        "mtime_ns": 1792109964056040376,
+        "ctime_ns": 1793550732255233704,
+        "relative": "custom_components/tinyprint/manifest.json"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/job.py",
+      "archive_path": "payload/9f/9f02ad255ea458940f3b1d35c43cb941ba23d738b2876742ef3969eaf6640cfc",
+      "sha256": "9f02ad255ea458940f3b1d35c43cb941ba23d738b2876742ef3969eaf6640cfc",
+      "oid": "50e940908edd0bd61bc75e05724da34b68241325",
+      "bytes": 1147,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/job.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061437,
+        "bytes": 1147,
+        "blocks": 8,
+        "mtime_ns": 1792109964023039890,
+        "ctime_ns": 1793550732254994983,
+        "relative": "custom_components/tinyprint/job.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/studio_runtime.py",
+      "archive_path": "payload/cc/cc7bd601d47a26491ef202fc4cc02a8f1e0d273dc4f37483a2377a89518204f8",
+      "sha256": "cc7bd601d47a26491ef202fc4cc02a8f1e0d273dc4f37483a2377a89518204f8",
+      "oid": "0bdd39500ac11c19b86fca93efa7d0f551a893de",
+      "bytes": 11687,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/studio_runtime.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061447,
+        "bytes": 11687,
+        "blocks": 24,
+        "mtime_ns": 1792109983298024080,
+        "ctime_ns": 1793550732271535504,
+        "relative": "custom_components/tinyprint/studio_runtime.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/entity.py",
+      "archive_path": "payload/14/1429ded7c22454f09b76de6bf4f611dc9b4c57546639457a24f6ea79d74e4d3b",
+      "sha256": "1429ded7c22454f09b76de6bf4f611dc9b4c57546639457a24f6ea79d74e4d3b",
+      "oid": "957eaa59ffbdbbf417ec317cec3bd53051d398f7",
+      "bytes": 959,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/entity.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061436,
+        "bytes": 959,
+        "blocks": 8,
+        "mtime_ns": 1792108137023318230,
+        "ctime_ns": 1793550732252808662,
+        "relative": "custom_components/tinyprint/entity.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/runtime.py",
+      "archive_path": "payload/51/516b795089a7046425357f3b9e66893dfb27761fc01cf7ffb7addb9202658e9e",
+      "sha256": "516b795089a7046425357f3b9e66893dfb27761fc01cf7ffb7addb9202658e9e",
+      "oid": "d4965b384184eae00b47d422644d66294f904763",
+      "bytes": 6744,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/runtime.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061441,
+        "bytes": 6744,
+        "blocks": 16,
+        "mtime_ns": 1792109964056040376,
+        "ctime_ns": 1793550732255557637,
+        "relative": "custom_components/tinyprint/runtime.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/studio_render.py",
+      "archive_path": "payload/10/109d0c7bd378fd912952f19b239375fdf4abd487b2f6e97241678f8b43b17aed",
+      "sha256": "109d0c7bd378fd912952f19b239375fdf4abd487b2f6e97241678f8b43b17aed",
+      "oid": "3e5d6fe2de0a693220a017c31feea096ef51d4d1",
+      "bytes": 18503,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/studio_render.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061446,
+        "bytes": 18503,
+        "blocks": 40,
+        "mtime_ns": 1792108137075318935,
+        "ctime_ns": 1793550732271124775,
+        "relative": "custom_components/tinyprint/studio_render.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/bridge_client.py",
+      "archive_path": "payload/c7/c78c7308ed91d682b8f75ae29b20f4a8ccaedf3c31ed6ddbbf2a73757b0ac6e9",
+      "sha256": "c78c7308ed91d682b8f75ae29b20f4a8ccaedf3c31ed6ddbbf2a73757b0ac6e9",
+      "oid": "b6b496f2e19a945448b999c7c5ede8962972c3e7",
+      "bytes": 19874,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/bridge_client.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061428,
+        "bytes": 19874,
+        "blocks": 40,
+        "mtime_ns": 1792113805831473966,
+        "ctime_ns": 1793550732251513136,
+        "relative": "custom_components/tinyprint/bridge_client.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/sensor.py",
+      "archive_path": "payload/80/80c0ed4d2e58e81246950c0191c9a0834abb60d85f895817bca5b70cc0101c4f",
+      "sha256": "80c0ed4d2e58e81246950c0191c9a0834abb60d85f895817bca5b70cc0101c4f",
+      "oid": "8a97717792200651acc12cf8d47b026b52062b76",
+      "bytes": 1114,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/sensor.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061442,
+        "bytes": 1114,
+        "blocks": 8,
+        "mtime_ns": 1792108137057318691,
+        "ctime_ns": 1793550732255658559,
+        "relative": "custom_components/tinyprint/sensor.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/services.yaml",
+      "archive_path": "payload/b4/b4f7cda77f1368d40c17a9c94afb613b1098bcf67d2233e466e2e2cbf22b4573",
+      "sha256": "b4f7cda77f1368d40c17a9c94afb613b1098bcf67d2233e466e2e2cbf22b4573",
+      "oid": "42db6366155525fe601ae3afb281faf0e3653562",
+      "bytes": 3759,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/services.yaml",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061443,
+        "bytes": 3759,
+        "blocks": 8,
+        "mtime_ns": 1792108137058318704,
+        "ctime_ns": 1793550732255813734,
+        "relative": "custom_components/tinyprint/services.yaml"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/protocol.py",
+      "archive_path": "payload/5a/5a3b4644579a59c604be496164bf31f73f889fbb72b3bf75dc52a59d0d68e69e",
+      "sha256": "5a3b4644579a59c604be496164bf31f73f889fbb72b3bf75dc52a59d0d68e69e",
+      "oid": "886ea61c9904e22b606c900ce9d5736c423f2e5d",
+      "bytes": 4288,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/protocol.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061439,
+        "bytes": 4288,
+        "blocks": 16,
+        "mtime_ns": 1792109964056040376,
+        "ctime_ns": 1793550732255344001,
+        "relative": "custom_components/tinyprint/protocol.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/diagnostics.py",
+      "archive_path": "payload/09/09dc1b05ba7ca5bc7c02ef43e3cf5b041faea33e77a4f3c94f6631be9d665377",
+      "sha256": "09dc1b05ba7ca5bc7c02ef43e3cf5b041faea33e77a4f3c94f6631be9d665377",
+      "oid": "c2176caea5540451ac1be8353f6f09b7c83d1c14",
+      "bytes": 811,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/diagnostics.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061435,
+        "bytes": 811,
+        "blocks": 8,
+        "mtime_ns": 1792109964055040361,
+        "ctime_ns": 1793550732252717365,
+        "relative": "custom_components/tinyprint/diagnostics.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/transport.py",
+      "archive_path": "payload/fa/fa2a65d3a720f8576848f6318ecc7fe0e6c50ef1948d88bf9270dadf9fbde903",
+      "sha256": "fa2a65d3a720f8576848f6318ecc7fe0e6c50ef1948d88bf9270dadf9fbde903",
+      "oid": "dc80b14d4b122a0f055342285991ea319cbd7fdb",
+      "bytes": 4191,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/transport.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061448,
+        "bytes": 4191,
+        "blocks": 16,
+        "mtime_ns": 1792108137091319151,
+        "ctime_ns": 1793550732271791976,
+        "relative": "custom_components/tinyprint/transport.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/bridge_runtime.py",
+      "archive_path": "payload/5b/5bcd078e616264faf7433ffcfe8248219b66c866e273194911d744c25cd3b6f8",
+      "sha256": "5bcd078e616264faf7433ffcfe8248219b66c866e273194911d744c25cd3b6f8",
+      "oid": "a0f1a0fc07eef953c80d4c9b5cfad06de8b534da",
+      "bytes": 3923,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/bridge_runtime.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061429,
+        "bytes": 3923,
+        "blocks": 8,
+        "mtime_ns": 1792109318287527607,
+        "ctime_ns": 1793550732251751815,
+        "relative": "custom_components/tinyprint/bridge_runtime.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/button.py",
+      "archive_path": "payload/9c/9cb2d8ef53faf0fe9a5d93fe4ea6bbefed789ca3c3185f1e8dea4604bb356a21",
+      "sha256": "9cb2d8ef53faf0fe9a5d93fe4ea6bbefed789ca3c3185f1e8dea4604bb356a21",
+      "oid": "c4c675f8579a18b3d15f0e636c4bf81bfc0d8a70",
+      "bytes": 983,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/button.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061431,
+        "bytes": 983,
+        "blocks": 8,
+        "mtime_ns": 1792108136986317729,
+        "ctime_ns": 1793550732252136002,
+        "relative": "custom_components/tinyprint/button.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/studio.py",
+      "archive_path": "payload/e4/e4f15b5050b94f9dcf0b64741a893222c7c3af2bf2740dfbbae20aeb62a858a0",
+      "sha256": "e4f15b5050b94f9dcf0b64741a893222c7c3af2bf2740dfbbae20aeb62a858a0",
+      "oid": "22baf72bdc80409bd305640a2235b32c3f5fecdf",
+      "bytes": 8547,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/studio.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061445,
+        "bytes": 8547,
+        "blocks": 24,
+        "mtime_ns": 1792116050391887621,
+        "ctime_ns": 1793550732258033890,
+        "relative": "custom_components/tinyprint/studio.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/att.py",
+      "archive_path": "payload/f6/f67308ace96fbe2119d144a323eb1a55e3e16bfcde856637e0ab0b538cf4550f",
+      "sha256": "f67308ace96fbe2119d144a323eb1a55e3e16bfcde856637e0ab0b538cf4550f",
+      "oid": "ee0b123af81b2f1003266766d0b07b9b4565d069",
+      "bytes": 28987,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/att.py",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061427,
+        "bytes": 28987,
+        "blocks": 64,
+        "mtime_ns": 1792109503164815916,
+        "ctime_ns": 1793550732241851762,
+        "relative": "custom_components/tinyprint/att.py"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/brand/icon.png",
+      "archive_path": "payload/86/8601e1b7382bb6cca896ff8e1603fcb2ca51ac7a72b16df1a4a9892ad7cdf0d5",
+      "sha256": "8601e1b7382bb6cca896ff8e1603fcb2ca51ac7a72b16df1a4a9892ad7cdf0d5",
+      "oid": "2bfcadc667f1925eafc8846394de70a5f6e5e532",
+      "bytes": 1488,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/brand/icon.png",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061449,
+        "bytes": 1488,
+        "blocks": 8,
+        "mtime_ns": 1792108136984317702,
+        "ctime_ns": 1793550732271966985,
+        "relative": "custom_components/tinyprint/brand/icon.png"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/translations/en.json",
+      "archive_path": "payload/56/568557c8b4f0e477d699023d4bfad844a03d5eb7af6f983419cc02c8cf9ad721",
+      "sha256": "568557c8b4f0e477d699023d4bfad844a03d5eb7af6f983419cc02c8cf9ad721",
+      "oid": "4b7671496307afd859d37dcd257dd254765b5034",
+      "bytes": 4634,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/translations/en.json",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061451,
+        "bytes": 4634,
+        "blocks": 16,
+        "mtime_ns": 1792109964061040449,
+        "ctime_ns": 1793550732289377760,
+        "relative": "custom_components/tinyprint/translations/en.json"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/translations/ru.json",
+      "archive_path": "payload/26/26957308933ae4ddeb18e56ff576fc79d54ff0857c9ac0f1b9ed46e9905c60d3",
+      "sha256": "26957308933ae4ddeb18e56ff576fc79d54ff0857c9ac0f1b9ed46e9905c60d3",
+      "oid": "0e2472e2d97ba3b2f6768697aa86cf55bee73ee9",
+      "bytes": 5943,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/translations/ru.json",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061452,
+        "bytes": 5943,
+        "blocks": 16,
+        "mtime_ns": 1792109964061040449,
+        "ctime_ns": 1793550732300579547,
+        "relative": "custom_components/tinyprint/translations/ru.json"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "custom_components/tinyprint/frontend/tinyprint-panel.js",
+      "archive_path": "payload/69/6940f1d047bab2fa9fc4e409753b1f76a34d0a541cee3195ff537106fa524b82",
+      "sha256": "6940f1d047bab2fa9fc4e409753b1f76a34d0a541cee3195ff537106fa524b82",
+      "oid": "7d93cb3ccd0038b9235150aa7d5b014a782852c9",
+      "bytes": 29184,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/frontend/tinyprint-panel.js",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061450,
+        "bytes": 29184,
+        "blocks": 64,
+        "mtime_ns": 1792109964055040361,
+        "ctime_ns": 1793550732288993657,
+        "relative": "custom_components/tinyprint/frontend/tinyprint-panel.js"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/browser-image.png",
+      "archive_path": "payload/30/30d5ea7297d581a85fe0eddda348687bddf1522718933a3ddf54705fdf6e3d84",
+      "sha256": "30d5ea7297d581a85fe0eddda348687bddf1522718933a3ddf54705fdf6e3d84",
+      "oid": "a35fa03f3aee9ef3f1d514316aba791a3e409c44",
+      "bytes": 3336,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/browser-image.png",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061481,
+        "bytes": 3336,
+        "blocks": 8,
+        "mtime_ns": 1792116102357588813,
+        "ctime_ns": 1793550732365816752,
+        "relative": "verification/browser-image.png"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/browser-results.json",
+      "archive_path": "payload/5b/5b75730aa4f62c63a04bcb5099f6708a2948f600e0564a51a50a813b05a8b84b",
+      "sha256": "5b75730aa4f62c63a04bcb5099f6708a2948f600e0564a51a50a813b05a8b84b",
+      "oid": "adb6567e3e436fb20494c1f4ea4d93c2514fd082",
+      "bytes": 882,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/browser-results.json",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061482,
+        "bytes": 882,
+        "blocks": 8,
+        "mtime_ns": 1792116106661614560,
+        "ctime_ns": 1793550732366060639,
+        "relative": "verification/browser-results.json"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/studio-desktop.png",
+      "archive_path": "payload/4e/4e950fdd52e33e099f6d0bb4dcba16caab880b9039847d651f45f4b37f9b46ae",
+      "sha256": "4e950fdd52e33e099f6d0bb4dcba16caab880b9039847d651f45f4b37f9b46ae",
+      "oid": "0c8006ab2d113e9954bbf78203d70a0b4555e8c6",
+      "bytes": 93575,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/studio-desktop.png",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061483,
+        "bytes": 93575,
+        "blocks": 184,
+        "mtime_ns": 1792116103322184372,
+        "ctime_ns": 1793550732398683283,
+        "relative": "verification/studio-desktop.png"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/studio-image.png",
+      "archive_path": "payload/4c/4cc95aae8a8fca46a8b71b74ecf0438b909c0d35dbb52c17a1a1f357e14b2809",
+      "sha256": "4cc95aae8a8fca46a8b71b74ecf0438b909c0d35dbb52c17a1a1f357e14b2809",
+      "oid": "aae3caa9f5897d62e2a16dca303969a374cbef28",
+      "bytes": 99338,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/studio-image.png",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061484,
+        "bytes": 99338,
+        "blocks": 200,
+        "mtime_ns": 1792116105190637867,
+        "ctime_ns": 1793550732422448136,
+        "relative": "verification/studio-image.png"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/studio-mobile.png",
+      "archive_path": "payload/16/16c7582edfa31c6dbf3b542ceef8b6bedfe1d8a7ef2a9c05f51adc68f77779b6",
+      "sha256": "16c7582edfa31c6dbf3b542ceef8b6bedfe1d8a7ef2a9c05f51adc68f77779b6",
+      "oid": "2c1e5e48e45770f73e56c5acc96fd387c4bf6763",
+      "bytes": 47348,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/studio-mobile.png",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061486,
+        "bytes": 47348,
+        "blocks": 96,
+        "mtime_ns": 1792116104111092131,
+        "ctime_ns": 1793550732442757061,
+        "relative": "verification/studio-mobile.png"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/bridge-panel.png",
+      "archive_path": "payload/9c/9ca03681581371c1a00191c57d65235cefdba3a2dd05c66c7e2361bcec1e6b8c",
+      "sha256": "9ca03681581371c1a00191c57d65235cefdba3a2dd05c66c7e2361bcec1e6b8c",
+      "oid": "d6416f922216ba0367a7abe048bcb463bebf923e",
+      "bytes": 96975,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/bridge-panel.png",
+        "mode": 384,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061480,
+        "bytes": 96975,
+        "blocks": 192,
+        "mtime_ns": 1792116106392838682,
+        "ctime_ns": 1793550732365395313,
+        "relative": "verification/bridge-panel.png"
+      },
+      "git_mode": "100644"
+    },
+    {
+      "path": "verification/studio-mobile-preview.png",
+      "archive_path": "payload/2c/2ce96d589b1bd480a3d7861eb1270990e4b8451d10b2e27d3ad7e5f05c4afa38",
+      "sha256": "2ce96d589b1bd480a3d7861eb1270990e4b8451d10b2e27d3ad7e5f05c4afa38",
+      "oid": "d31046354d21456bdfa3654715c446b5613753f6",
+      "bytes": 38322,
+      "source_signature": {
+        "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification/studio-mobile-preview.png",
+        "mode": 436,
+        "kind": "file",
+        "device": 2081,
+        "inode": 9061485,
+        "bytes": 38322,
+        "blocks": 80,
+        "mtime_ns": 1792116104238929520,
+        "ctime_ns": 1793550732439732446,
+        "relative": "verification/studio-mobile-preview.png"
+      },
+      "git_mode": "100644"
+    }
+  ],
+  "symlinks": [],
+  "directories": [
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/verification",
+      "mode": 448,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060083,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792110098519021139,
+      "ctime_ns": 1793550732445407156,
+      "relative": "verification"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060080,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792108136955317310,
+      "ctime_ns": 1793550732238093193,
+      "relative": "custom_components"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060079,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792114769589606408,
+      "ctime_ns": 1793550732231587773,
+      "relative": "bridge"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/tests",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060082,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792116050391887621,
+      "ctime_ns": 1793550732346626593,
+      "relative": "tests"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060081,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792115655410557993,
+      "ctime_ns": 1793550732301502178,
+      "relative": "docs"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/.github",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060078,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792108136918668163,
+      "ctime_ns": 1793550732231587773,
+      "relative": ".github"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/.github/workflows",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060100,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792110440037907301,
+      "ctime_ns": 1793550732231587773,
+      "relative": ".github/workflows"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060151,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792108137093319178,
+      "ctime_ns": 1793550732302512063,
+      "relative": "docs/superpowers"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/plans",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060155,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792108444767516504,
+      "ctime_ns": 1793550732302824246,
+      "relative": "docs/superpowers/plans"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/docs/superpowers/specs",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060156,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792108398462882893,
+      "ctime_ns": 1793550732306218338,
+      "relative": "docs/superpowers/specs"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/bridge/tinyprint_bridge",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060101,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792114769968611522,
+      "ctime_ns": 1793550732238093193,
+      "relative": "bridge/tinyprint_bridge"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060115,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792116050391887621,
+      "ctime_ns": 1793550732271966985,
+      "relative": "custom_components/tinyprint"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/frontend",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060124,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792109964055040361,
+      "ctime_ns": 1793550732289377760,
+      "relative": "custom_components/tinyprint/frontend"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/translations",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060125,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792109964061040449,
+      "ctime_ns": 1793550732301146160,
+      "relative": "custom_components/tinyprint/translations"
+    },
+    {
+      "path": "/mnt/wd500/home-offload/xp/ha-tinyprint/.worktrees/bridge-transport/custom_components/tinyprint/brand",
+      "mode": 509,
+      "kind": "directory",
+      "device": 2081,
+      "inode": 9060123,
+      "bytes": 4096,
+      "blocks": 8,
+      "mtime_ns": 1792108136960317377,
+      "ctime_ns": 1793550732272188288,
+      "relative": "custom_components/tinyprint/brand"
+    }
+  ],
+  "metadata": [
+    {
+      "path": "COMMIT_EDITMSG",
+      "archive_path": "payload/fc/fcc13d6d1ecc8a4ff1d1f8dbedc8b59df43fc64a7079242273fb00d4502af289",
+      "sha256": "fcc13d6d1ecc8a4ff1d1f8dbedc8b59df43fc64a7079242273fb00d4502af289",
+      "oid": "3bd0a1e1c7a3e2b0111c37721366d151a9be90e7",
+      "bytes": 464,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/COMMIT_EDITMSG",
+        "dest": "worktree/39611c114a6a/gitdir/COMMIT_EDITMSG",
+        "bytes": 464,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061369,
+        "mtime_ns": 1792115866603918226,
+        "ctime_ns": 1793550732221241364
+      }
+    },
+    {
+      "path": "FETCH_HEAD",
+      "archive_path": "payload/0b/0b73d521dc6b939c9c618e8f6073aac2242b60e001b2f1de56c14ad8ab38e6af",
+      "sha256": "0b73d521dc6b939c9c618e8f6073aac2242b60e001b2f1de56c14ad8ab38e6af",
+      "oid": "8c52d32a8a022c6b63109e0a6340a4e537030a03",
+      "bytes": 251,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/FETCH_HEAD",
+        "dest": "worktree/39611c114a6a/gitdir/FETCH_HEAD",
+        "bytes": 251,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061370,
+        "mtime_ns": 1792116025514551942,
+        "ctime_ns": 1793550732221426582
+      }
+    },
+    {
+      "path": "HEAD",
+      "archive_path": "payload/72/7233fec9ffba9cb99fc9c02df51519eb82de3bd2eb7b2d755748825c0530a2d9",
+      "sha256": "7233fec9ffba9cb99fc9c02df51519eb82de3bd2eb7b2d755748825c0530a2d9",
+      "oid": "15577a9a5331367deac9df1d452dba0587223399",
+      "bytes": 38,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/HEAD",
+        "dest": "worktree/39611c114a6a/gitdir/HEAD",
+        "bytes": 38,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061371,
+        "mtime_ns": 1792682031868425438,
+        "ctime_ns": 1793550732221558422
+      }
+    },
+    {
+      "path": "ORIG_HEAD",
+      "archive_path": "payload/a9/a98408676f2c67813c2a04970a8420d67f526e998bce1fcda24440c299887623",
+      "sha256": "a98408676f2c67813c2a04970a8420d67f526e998bce1fcda24440c299887623",
+      "oid": "b6c2b378d474391398cfdf11ec97b2d0c5a0c8e3",
+      "bytes": 41,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/ORIG_HEAD",
+        "dest": "worktree/39611c114a6a/gitdir/ORIG_HEAD",
+        "bytes": 41,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061372,
+        "mtime_ns": 1792116050287886217,
+        "ctime_ns": 1793550732221664219
+      }
+    },
+    {
+      "path": "commondir",
+      "archive_path": "payload/34/340ddcb67a6204f742cd1e28e5b462622dde7daaa8ee36001897196aacdc6d47",
+      "sha256": "340ddcb67a6204f742cd1e28e5b462622dde7daaa8ee36001897196aacdc6d47",
+      "oid": "aab0408ceca61b98818f783c76b074312fd5cd80",
+      "bytes": 6,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/commondir",
+        "dest": "worktree/39611c114a6a/gitdir/commondir",
+        "bytes": 6,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061373,
+        "mtime_ns": 1792682031868260768,
+        "ctime_ns": 1793550732221766682
+      }
+    },
+    {
+      "path": "gitdir",
+      "archive_path": "payload/9d/9d55c69d7441bf07e2adc28074db9b47642ec15b0aa1eb493fd6fb3f8b7b8dbe",
+      "sha256": "9d55c69d7441bf07e2adc28074db9b47642ec15b0aa1eb493fd6fb3f8b7b8dbe",
+      "oid": "5837eb7a56297bc37337f44e9fe83fac5f7ac0b9",
+      "bytes": 61,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/gitdir",
+        "dest": "worktree/39611c114a6a/gitdir/gitdir",
+        "bytes": 61,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061374,
+        "mtime_ns": 1792682031869367372,
+        "ctime_ns": 1793550732221856854
+      }
+    },
+    {
+      "path": "index",
+      "archive_path": "payload/45/45d4b4071a9b85b31f0bcb26d3772368651f1ccea701d55ab04fece89546f7f0",
+      "sha256": "45d4b4071a9b85b31f0bcb26d3772368651f1ccea701d55ab04fece89546f7f0",
+      "oid": "715171b087971104cd9ada82b00908c4389e0952",
+      "bytes": 7322,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/index",
+        "dest": "worktree/39611c114a6a/gitdir/index",
+        "bytes": 7322,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061375,
+        "mtime_ns": 1792681349076656419,
+        "ctime_ns": 1793550732221963568
+      }
+    },
+    {
+      "path": "logs/HEAD",
+      "archive_path": "payload/a5/a578f88b2e94a71e358cba56128afe2a313d31c8fe432bff952932bc91903c9d",
+      "sha256": "a578f88b2e94a71e358cba56128afe2a313d31c8fe432bff952932bc91903c9d",
+      "oid": "1b586dc9c8c1fb8fcff2d9aa16ece9d2c32c289a",
+      "bytes": 2050,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/logs/HEAD",
+        "dest": "worktree/39611c114a6a/gitdir/logs/HEAD",
+        "bytes": 2050,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061378,
+        "mtime_ns": 1792116050683891561,
+        "ctime_ns": 1793550732222535472
+      }
+    },
+    {
+      "path": "review-stamp",
+      "archive_path": "payload/10/1081a09dadeaaeb8897008b28542afa73ed82111e592ebcfb7b1a207da195168",
+      "sha256": "1081a09dadeaaeb8897008b28542afa73ed82111e592ebcfb7b1a207da195168",
+      "oid": "fb3b3ddef66d79ce177951224251a6e1046791a1",
+      "bytes": 65,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/review-stamp",
+        "dest": "worktree/39611c114a6a/gitdir/review-stamp",
+        "bytes": 65,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061376,
+        "mtime_ns": 1792115857788864217,
+        "ctime_ns": 1793550732222080449
+      }
+    },
+    {
+      "path": "review-stamp-diff",
+      "archive_path": "payload/4e/4e487d02f0df151670b4344b17de1a01c3678b725d9ca0f081d68edfae13b856",
+      "sha256": "4e487d02f0df151670b4344b17de1a01c3678b725d9ca0f081d68edfae13b856",
+      "oid": "acfab34bd92aa6087943e1cc01d45a75dd5c856d",
+      "bytes": 14278,
+      "source_signature": {
+        "source": "/mnt/wd500/home-offload/xp/ha-tinyprint/.git/worktrees/bridge-transport/review-stamp-diff",
+        "dest": "worktree/39611c114a6a/gitdir/review-stamp-diff",
+        "bytes": 14278,
+        "mode": 436,
+        "device": 2081,
+        "inode": 9061377,
+        "mtime_ns": 1792115858041150791,
+        "ctime_ns": 1793550732222298960
+      }
+    }
+  ],
+  "index_entries": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "mode": "100644",
+      "oid": "0748ab59a735e2d7bb24b3e64568ca0e940af566",
+      "stage": 0
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "oid": "2e7b24db169ab245ef7a490f381c206201765b8d",
+      "stage": 0
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "oid": "76e559d14cf3c009622f15cff7cbdd4428d77db1",
+      "stage": 0
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "oid": "216d8b9471ec0d8629f1213a830f8cac416897c8",
+      "stage": 0
+    },
+    {
+      "path": "bridge/install.sh",
+      "mode": "100755",
+      "oid": "116fac861d0d667d865e5e76ea21e9338239be3d",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint-bridge.service",
+      "mode": "100644",
+      "oid": "3a65d85287078fd870c289cf56334b8c3f0b7b3a",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/__init__.py",
+      "mode": "100644",
+      "oid": "c2e49dcf2d64a7a202c4ce5e632d5d9146c190cd",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/__main__.py",
+      "mode": "100644",
+      "oid": "6cecd76d0f2c32f8fca8541050a3646d247fdb4a",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/_shared.py",
+      "mode": "100644",
+      "oid": "68dd753da3dc4a55d243d2720d3a63d3a3bee5e6",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/config.py",
+      "mode": "100644",
+      "oid": "a0f4b325f997a7eee7fd6d9c82397f9987f082e5",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/jobs.py",
+      "mode": "100644",
+      "oid": "b0dc5cdcde9b6056d9c01eb0f914951cac550495",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/link.py",
+      "mode": "100644",
+      "oid": "c33161bc460d479efc85acf4afba36f1e8a7a62f",
+      "stage": 0
+    },
+    {
+      "path": "bridge/tinyprint_bridge/server.py",
+      "mode": "100644",
+      "oid": "ad2f1726ef6576f90f33452c0ca13e0f5c21f354",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/__init__.py",
+      "mode": "100644",
+      "oid": "56952cda6ff504cd0b9598defed10046d93e1195",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/att.py",
+      "mode": "100644",
+      "oid": "ee0b123af81b2f1003266766d0b07b9b4565d069",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/brand/icon.png",
+      "mode": "100644",
+      "oid": "2bfcadc667f1925eafc8846394de70a5f6e5e532",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/bridge_client.py",
+      "mode": "100644",
+      "oid": "b6b496f2e19a945448b999c7c5ede8962972c3e7",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/bridge_runtime.py",
+      "mode": "100644",
+      "oid": "a0f1a0fc07eef953c80d4c9b5cfad06de8b534da",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/bridge_wire.py",
+      "mode": "100644",
+      "oid": "067b3f3222c289cc6d7abb74c179db86fa62aa18",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/button.py",
+      "mode": "100644",
+      "oid": "c4c675f8579a18b3d15f0e636c4bf81bfc0d8a70",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/config_flow.py",
+      "mode": "100644",
+      "oid": "de847af6322f95d527695ab8de96795f1710cd71",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/connection.py",
+      "mode": "100644",
+      "oid": "2fa18e7c8e6abf81f702873ae393165a00009a79",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/const.py",
+      "mode": "100644",
+      "oid": "aae4eeb7b28bead6e850b8ac08351016ee4e1cc6",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/diagnostics.py",
+      "mode": "100644",
+      "oid": "c2176caea5540451ac1be8353f6f09b7c83d1c14",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/entity.py",
+      "mode": "100644",
+      "oid": "957eaa59ffbdbbf417ec317cec3bd53051d398f7",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/frontend/tinyprint-panel.js",
+      "mode": "100644",
+      "oid": "7d93cb3ccd0038b9235150aa7d5b014a782852c9",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/job.py",
+      "mode": "100644",
+      "oid": "50e940908edd0bd61bc75e05724da34b68241325",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/manifest.json",
+      "mode": "100644",
+      "oid": "58eb8a06528660951517d0a24ab74c2246f06cc6",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/protocol.py",
+      "mode": "100644",
+      "oid": "886ea61c9904e22b606c900ce9d5736c423f2e5d",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/render.py",
+      "mode": "100644",
+      "oid": "5e5091f6d95a24a14d8362f0e1a6437763a22062",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/runtime.py",
+      "mode": "100644",
+      "oid": "d4965b384184eae00b47d422644d66294f904763",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/sensor.py",
+      "mode": "100644",
+      "oid": "8a97717792200651acc12cf8d47b026b52062b76",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/services.yaml",
+      "mode": "100644",
+      "oid": "42db6366155525fe601ae3afb281faf0e3653562",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/strings.json",
+      "mode": "100644",
+      "oid": "4b7671496307afd859d37dcd257dd254765b5034",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/studio.py",
+      "mode": "100644",
+      "oid": "22baf72bdc80409bd305640a2235b32c3f5fecdf",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/studio_render.py",
+      "mode": "100644",
+      "oid": "3e5d6fe2de0a693220a017c31feea096ef51d4d1",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/studio_runtime.py",
+      "mode": "100644",
+      "oid": "0bdd39500ac11c19b86fca93efa7d0f551a893de",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/translations/en.json",
+      "mode": "100644",
+      "oid": "4b7671496307afd859d37dcd257dd254765b5034",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/translations/ru.json",
+      "mode": "100644",
+      "oid": "0e2472e2d97ba3b2f6768697aa86cf55bee73ee9",
+      "stage": 0
+    },
+    {
+      "path": "custom_components/tinyprint/transport.py",
+      "mode": "100644",
+      "oid": "dc80b14d4b122a0f055342285991ea319cbd7fdb",
+      "stage": 0
+    },
+    {
+      "path": "docs/bridge.md",
+      "mode": "100644",
+      "oid": "708c899bd00baf64d301a063aa37eb8331eac3f0",
+      "stage": 0
+    },
+    {
+      "path": "docs/studio.md",
+      "mode": "100644",
+      "oid": "809bee40dac205043b1e8268d3f80ce91cdbe94a",
+      "stage": 0
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-14-tinyprint.md",
+      "mode": "100644",
+      "oid": "7d097c6391c8f8ba77b02d14922e625db67053c4",
+      "stage": 0
+    },
+    {
+      "path": "docs/superpowers/plans/2026-10-16-tinyprint-bridge.md",
+      "mode": "100644",
+      "oid": "24771ee30ac0771a520aded37b1f98c0ff92441a",
+      "stage": 0
+    },
+    {
+      "path": "docs/superpowers/review-resolution.md",
+      "mode": "100644",
+      "oid": "30d0a1f00bb690302eccb9ca387ffdc8217b7308",
+      "stage": 0
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-14-tinyprint-design.md",
+      "mode": "100644",
+      "oid": "afb7c3f10b4ac64aac3ddc5d814c8aa98023b453",
+      "stage": 0
+    },
+    {
+      "path": "docs/superpowers/specs/2026-10-16-tinyprint-bridge-design.md",
+      "mode": "100644",
+      "oid": "aa0221ef40314c97d7532cc1ff42b03c600d1ee5",
+      "stage": 0
+    },
+    {
+      "path": "hacs.json",
+      "mode": "100644",
+      "oid": "54fa3f7bd98bc027cab562ee3e609adb7c4a72c8",
+      "stage": 0
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100644",
+      "oid": "903bdd65c69f89ae74922038caa7c15e2c7cc905",
+      "stage": 0
+    },
+    {
+      "path": "tests/att_fake.py",
+      "mode": "100644",
+      "oid": "aca568d059f8c636a4240880c64392cdc73fd35f",
+      "stage": 0
+    },
+    {
+      "path": "tests/bridge_fake.py",
+      "mode": "100644",
+      "oid": "d010e2fb35ddd4cda3881a1a60492766aa24f02e",
+      "stage": 0
+    },
+    {
+      "path": "tests/browser_studio.py",
+      "mode": "100644",
+      "oid": "092b2b41d4f3914e63af72ca681647eabd328afd",
+      "stage": 0
+    },
+    {
+      "path": "tests/shared_loader.py",
+      "mode": "100644",
+      "oid": "095021caa08e9124ba20a82bb1300281a5ccc7a0",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_att.py",
+      "mode": "100644",
+      "oid": "8552475198db219eca0d16b6a12bb8f0a6109329",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_client.py",
+      "mode": "100644",
+      "oid": "5c12a71858551d02c71c410ad129f116ed2196a9",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_config.py",
+      "mode": "100644",
+      "oid": "161cd6a01a27c4d14b9641b92d1501f91a7d12a1",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_installer.py",
+      "mode": "100644",
+      "oid": "9b0ab6a47744072957ba562a236a240243c4540c",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_jobs.py",
+      "mode": "100644",
+      "oid": "d8f576eec8b6b34e2fcbf34b64be204d53309474",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_link.py",
+      "mode": "100644",
+      "oid": "1d56c448ac47fbd83a90ec7fb507fe7d4d2fc623",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_server.py",
+      "mode": "100644",
+      "oid": "5e96af1ed2e49633f91334e43b682dc27f7a9349",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_bridge_wire.py",
+      "mode": "100644",
+      "oid": "96779521355b8178979e4dafaeaf0010ae31cc4f",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_core.py",
+      "mode": "100644",
+      "oid": "b882c57b44fe49c6619009c45ce5e3f3bed505b4",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_frame_counter.py",
+      "mode": "100644",
+      "oid": "061a7c7379e2da276a580013c485a92d0b3003db",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_ha.py",
+      "mode": "100644",
+      "oid": "f7eeb7338b9a4f0ae87dbfe63eae76ab3878e3d2",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_ha_bridge.py",
+      "mode": "100644",
+      "oid": "deac1ebba3e485754e05995e5e9146e3745362d4",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_ha_bridge_e2e.py",
+      "mode": "100644",
+      "oid": "87821f48833fee8ace5ef8fb59a72a4593e72bd2",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_ha_studio.py",
+      "mode": "100644",
+      "oid": "553f81d2244df8711b907b69bfffac413f9a8052",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_studio_render.py",
+      "mode": "100644",
+      "oid": "fa891126bdbd81f38826f8bc61277dc79099430f",
+      "stage": 0
+    },
+    {
+      "path": "tests/test_transport.py",
+      "mode": "100644",
+      "oid": "e3e06656d7a0bc1b109aca4d4353db39f1baf099",
+      "stage": 0
+    }
+  ],
+  "index_entries_sha256": "bd0b809cfc11615cbb8060ba4463153413529dd9c9e395beebff5cad01701947",
+  "index_flags": [
+    "H .github/workflows/validate.yml",
+    "H .gitignore",
+    "H LICENSE",
+    "H README.md",
+    "H bridge/install.sh",
+    "H bridge/tinyprint-bridge.service",
+    "H bridge/tinyprint_bridge/__init__.py",
+    "H bridge/tinyprint_bridge/__main__.py",
+    "H bridge/tinyprint_bridge/_shared.py",
+    "H bridge/tinyprint_bridge/config.py",
+    "H bridge/tinyprint_bridge/jobs.py",
+    "H bridge/tinyprint_bridge/link.py",
+    "H bridge/tinyprint_bridge/server.py",
+    "H custom_components/tinyprint/__init__.py",
+    "H custom_components/tinyprint/att.py",
+    "H custom_components/tinyprint/brand/icon.png",
+    "H custom_components/tinyprint/bridge_client.py",
+    "H custom_components/tinyprint/bridge_runtime.py",
+    "H custom_components/tinyprint/bridge_wire.py",
+    "H custom_components/tinyprint/button.py",
+    "H custom_components/tinyprint/config_flow.py",
+    "H custom_components/tinyprint/connection.py",
+    "H custom_components/tinyprint/const.py",
+    "H custom_components/tinyprint/diagnostics.py",
+    "H custom_components/tinyprint/entity.py",
+    "H custom_components/tinyprint/frontend/tinyprint-panel.js",
+    "H custom_components/tinyprint/job.py",
+    "H custom_components/tinyprint/manifest.json",
+    "H custom_components/tinyprint/protocol.py",
+    "H custom_components/tinyprint/render.py",
+    "H custom_components/tinyprint/runtime.py",
+    "H custom_components/tinyprint/sensor.py",
+    "H custom_components/tinyprint/services.yaml",
+    "H custom_components/tinyprint/strings.json",
+    "H custom_components/tinyprint/studio.py",
+    "H custom_components/tinyprint/studio_render.py",
+    "H custom_components/tinyprint/studio_runtime.py",
+    "H custom_components/tinyprint/translations/en.json",
+    "H custom_components/tinyprint/translations/ru.json",
+    "H custom_components/tinyprint/transport.py",
+    "H docs/bridge.md",
+    "H docs/studio.md",
+    "H docs/superpowers/plans/2026-10-14-tinyprint.md",
+    "H docs/superpowers/plans/2026-10-16-tinyprint-bridge.md",
+    "H docs/superpowers/review-resolution.md",
+    "H docs/superpowers/specs/2026-10-14-tinyprint-design.md",
+    "H docs/superpowers/specs/2026-10-16-tinyprint-bridge-design.md",
+    "H hacs.json",
+    "H pyproject.toml",
+    "H tests/att_fake.py",
+    "H tests/bridge_fake.py",
+    "H tests/browser_studio.py",
+    "H tests/shared_loader.py",
+    "H tests/test_att.py",
+    "H tests/test_bridge_client.py",
+    "H tests/test_bridge_config.py",
+    "H tests/test_bridge_installer.py",
+    "H tests/test_bridge_jobs.py",
+    "H tests/test_bridge_link.py",
+    "H tests/test_bridge_server.py",
+    "H tests/test_bridge_wire.py",
+    "H tests/test_core.py",
+    "H tests/test_frame_counter.py",
+    "H tests/test_ha.py",
+    "H tests/test_ha_bridge.py",
+    "H tests/test_ha_bridge_e2e.py",
+    "H tests/test_ha_studio.py",
+    "H tests/test_studio_render.py",
+    "H tests/test_transport.py",
+    ""
+  ],
+  "index_flags_sha256": "53bfe795fdfca5d55661a4828dfc196a966848f477afda0d47a778628e821417",
+  "at": "2026-12-05T00:34:51.636291+00:00",
+  "index_stage_tree": "41fd30405479ed42d40243cd5d4394d36e4e437c"
+}

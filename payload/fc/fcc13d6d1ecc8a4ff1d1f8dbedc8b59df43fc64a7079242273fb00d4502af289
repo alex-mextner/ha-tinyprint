@@ -1,0 +1,8 @@
+docs: document the bridge, run its tests in CI and pin the late-start refusal over HTTP (refs #6)
+
+README and docs/studio.md describe the bridge transport, options and response
+fields; the design spec and plan are added; CI runs the pure bridge suites with
+aiohttp installed and exposes bridge/ to the Home Assistant image tests; an HTTP
+test pins that a start arriving after its blind cancel is refused.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

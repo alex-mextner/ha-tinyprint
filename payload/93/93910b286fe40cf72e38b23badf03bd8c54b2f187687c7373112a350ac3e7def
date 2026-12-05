@@ -1,0 +1,186 @@
+55344a217837629d8c4060dee6418f6851b49ef4
+diff --git a/custom_components/tinyprint/frontend/tinyprint-panel.js b/custom_components/tinyprint/frontend/tinyprint-panel.js
+index 07dbd2a..812d2b1 100644
+--- a/custom_components/tinyprint/frontend/tinyprint-panel.js
++++ b/custom_components/tinyprint/frontend/tinyprint-panel.js
+@@ -223,6 +223,7 @@ class TinyPrintPanel extends HTMLElement {
+   document() {
+     const options = {};
+     this.shadowRoot.querySelectorAll('[data-option]').forEach(control => {
++      if (control.closest('[hidden]')) return;
+       if (control.dataset.option === 'preset' && !control.value) return;
+       options[control.dataset.option] = control.type === 'checkbox' ? control.checked : (control.hasAttribute('data-number') ? Number(control.value) : control.value);
+     });
+diff --git a/custom_components/tinyprint/job.py b/custom_components/tinyprint/job.py
+index b0af5c2..50e9409 100644
+--- a/custom_components/tinyprint/job.py
++++ b/custom_components/tinyprint/job.py
+@@ -1,6 +1,7 @@
+ """Run a cancellable print job without cancelling its HA service caller."""
+ 
+ import asyncio
++import contextlib
+ from collections.abc import Coroutine
+ from typing import Any
+ 
+@@ -20,7 +21,10 @@ async def run_owned_job(
+     except asyncio.CancelledError:
+         if asyncio.current_task().cancelling():
+             task.cancel()
+-            await asyncio.wait({task})
++            # Repeated caller cancels must not release the printer before the job ends.
++            while not task.done():
++                with contextlib.suppress(asyncio.CancelledError):
++                    await asyncio.wait({task})
+             raise
+         raise HomeAssistantError(cancelled_message) from None
+     finally:
+diff --git a/custom_components/tinyprint/studio_runtime.py b/custom_components/tinyprint/studio_runtime.py
+index ab2b161..9ec1072 100644
+--- a/custom_components/tinyprint/studio_runtime.py
++++ b/custom_components/tinyprint/studio_runtime.py
+@@ -1,6 +1,7 @@
+ """Studio jobs and payload-free tracing around the established BLE transport."""
+ 
+ import asyncio
++import contextlib
+ import hashlib
+ import logging
+ from time import monotonic
+@@ -170,9 +171,18 @@ class StudioPrinter(TinyPrintPrinter):
+         self.begin()
+         self.phase("rendering", "rendering")
+         try:
+-            data, height = await self.hass.async_add_executor_job(
+-                self._render, kind, payload, font_size
+-            )
++            render = self.hass.async_add_executor_job(self._render, kind, payload, font_size)
++            try:
++                data, height = await asyncio.shield(render)
++            except asyncio.CancelledError:
++                # Keep the printer lock until the executor render actually finishes,
++                # even if another cancel arrives while waiting.
++                while not render.done():
++                    with contextlib.suppress(asyncio.CancelledError):
++                        await asyncio.wait({render})
++                if not render.cancelled():
++                    render.exception()
++                raise
+             async with self.connection() as client:
+                 self.phase("gatt_validation", "printing")
+                 stats = await send_bitmap(TrackedClient(client, self), data, height)
+diff --git a/docs/studio.md b/docs/studio.md
+index f85a844..7e561d0 100644
+--- a/docs/studio.md
++++ b/docs/studio.md
+@@ -187,4 +187,5 @@ python tests/browser_studio.py                          # requires Playwright/Ch
+ The browser harness loads the real packaged web component and real renderer but
+ simulates HA service routing and Bluetooth. Screenshots are labelled accordingly.
+ It checks mobile layout, upload, presets, stale previews, explicit single printing,
+-no print during diagnosis, injection safety and browser exceptions.
++no print during diagnosis, hidden image options left out of template previews,
++injection safety and browser exceptions.
+diff --git a/tests/browser_studio.py b/tests/browser_studio.py
+index eb5d0ac..139c8dc 100644
+--- a/tests/browser_studio.py
++++ b/tests/browser_studio.py
+@@ -178,6 +178,22 @@ async def main():
+             "calls.filter(c=>c.service==='print_document').length===1 && calls.filter(c=>c.service==='diagnose').length===1"
+         )
+         checks.append("diagnosis never invokes a print service")
++        await page.locator("#width").fill("")
++        await page.locator('[data-mode="template"]').click()
++        previews = await page.evaluate("calls.filter(c=>c.service==='preview').length")
++        await page.locator("#preview").click()
++        await page.wait_for_function(
++            f"calls.filter(c=>c.service==='preview').length>{previews} && !document.querySelector('tinyprint-panel').busy"
++        )
++        assert await page.evaluate("!!document.querySelector('tinyprint-panel').signature")
++        sent = await page.evaluate(
++            "Object.keys(calls.filter(c=>c.service==='preview').at(-1).service_data.document.options)"
++        )
++        image_only = {"preset", "method", "rotate", "fit", "width", "invert"}
++        image_only |= {"brightness", "contrast", "sharpness", "threshold"}
++        assert not image_only & set(sent), sent
++        assert {"font_size", "qr_size"} <= set(sent), sent
++        checks.append("hidden image controls are not sent with template previews")
+         await page.locator('[data-mode="template"]').click()
+         await page.locator("#field-title").fill('<img src=x onerror="window.pwned=true">')
+         await page.locator("#automation").evaluate("(e)=>e.open=true")
+diff --git a/tests/test_ha_studio.py b/tests/test_ha_studio.py
+index 28e7db5..89bd347 100644
+--- a/tests/test_ha_studio.py
++++ b/tests/test_ha_studio.py
+@@ -4,6 +4,7 @@ import asyncio
+ import base64
+ import io
+ import tempfile
++import threading
+ import unittest
+ from types import SimpleNamespace
+ from unittest.mock import AsyncMock, MagicMock, patch
+@@ -256,6 +257,64 @@ class StudioAPITests(unittest.IsolatedAsyncioTestCase):
+         self.assertTrue(printer.last_result.get("failure_phase"))
+         client.disconnect.assert_awaited()
+ 
++    async def test_cancel_during_render_holds_printer_until_worker_finishes(self):
++        await self._assert_cancel_waits_for_render(cancels=1)
++
++    async def test_repeated_cancel_during_render_still_holds_printer(self):
++        await self._assert_cancel_waits_for_render(cancels=2)
++
++    async def test_repeated_caller_cancel_during_render_still_holds_printer(self):
++        await self._assert_cancel_waits_for_render(cancels=0, caller_cancels=2)
++
++    async def _assert_cancel_waits_for_render(self, cancels, caller_cancels=0):
++        from custom_components.tinyprint.studio_runtime import StudioPrinter
++
++        printer = StudioPrinter(self.hass, "one", "AA:BB:CC:DD:EE:FF", "Test", None)
++        started = threading.Event()
++        release = threading.Event()
++
++        def render(*args):
++            started.set()
++            release.wait(5)
++            return bytes(48), 1
++
++        try:
++            with (
++                patch.object(printer, "_render", new=render),
++                patch(
++                    "custom_components.tinyprint.studio_runtime.establish_connection",
++                    new=AsyncMock(),
++                ) as connect,
++            ):
++                caller = asyncio.create_task(printer.async_print("text", "Hello"))
++                await asyncio.wait_for(asyncio.to_thread(started.wait, 2), 3)
++                cancel_tasks = []
++                for _ in range(cancels):
++                    cancel_tasks.append(asyncio.create_task(printer.async_cancel()))
++                    await asyncio.sleep(0.2)
++                for _ in range(caller_cancels):
++                    caller.cancel()
++                    await asyncio.sleep(0.2)
++                self.assertTrue(printer.lock.locked())
++                with self.assertRaises(ServiceValidationError):
++                    await printer.async_print("text", "Second")
++                self.assertFalse(caller.done())
++                self.assertFalse(any(task.done() for task in cancel_tasks))
++                release.set()
++                await asyncio.wait_for(asyncio.gather(*cancel_tasks), 3)
++                if caller_cancels:
++                    with self.assertRaises(asyncio.CancelledError):
++                        await asyncio.wait_for(caller, 3)
++                else:
++                    with self.assertRaises(HomeAssistantError) as raised:
++                        await asyncio.wait_for(caller, 3)
++                    self.assertIn("cannot be recalled", str(raised.exception))
++        finally:
++            release.set()
++        self.assertFalse(printer.lock.locked())
++        self.assertIsNone(printer.task)
++        connect.assert_not_called()
++
+     async def test_diagnose_cancel_says_no_print_was_sent(self):
+         from custom_components.tinyprint.studio_runtime import StudioPrinter
+ 
